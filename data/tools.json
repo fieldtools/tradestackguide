@@ -68,7 +68,7 @@
    "Extra users $29/mo each",
    "Chemical/material tracking not listed on pricing page"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-29",
   "add_ons": "Marketing Suite $99/mo, Receptionist (AI) $29/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -435,7 +435,7 @@
    "AI Website Builder is a $34.99/mo add-on except on Max"
   ],
   "add_ons": "AI Website Builder $34.99/mo on Essentials, Beginner, Pro and Elite (included on Max); extra storage +100 GB $9.99/mo, +500 GB $34.99/mo, +2 TB $99.99/mo",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-11-29",
   "recurring_billing": "Recurring jobs, recurring billing (invoice subscriptions), deposits and partial payments, card on file and built-in weather forecasts on every plan; mass invoicing from Beginner; assigning jobs to team members from Pro"
  },
  {
@@ -492,7 +492,7 @@
    "QuickBooks sync only on Enterprise ($49.99/mo annual)",
    "Pricing page lists web, desktop and Android app access (no iOS mentioned); month-to-month prices not published"
   ],
-  "last_verified": "2026-11-21"
+  "last_verified": "2026-11-29"
  },
  {
   "slug": "service-autopilot",
@@ -597,7 +597,8 @@
   "online_booking": "Customer portal: clients approve estimates, submit requests, pay invoices",
   "rating": "unknown",
   "sources": [
-   "https://granum.com/lmn/pricing/"
+   "https://granum.com/lmn/pricing/",
+   "https://granum.com/lmn/estimating/"
   ],
   "best_for": "Landscaping companies with crews that budget and estimate by overhead and labor hours",
   "starting_price": "From $297/mo (Starter: 1 office + 5 crew licenses), plus onboarding fee",
@@ -611,7 +612,7 @@
    "One-time onboarding fee, amount not published",
    "Real-time job costing and material tracking need Professional ($648/mo)"
   ],
-  "last_verified": "2026-11-21"
+  "last_verified": "2026-11-29"
  },
  {
   "slug": "kickserv",
@@ -1539,7 +1540,8 @@
   "sources": [
    "https://www.youraspire.com/aspire-plans",
    "https://www.youraspire.com/faqs",
-   "https://www.youraspire.com/industries/landscape-business-software/invoicing"
+   "https://www.youraspire.com/industries/landscape-business-software/invoicing",
+   "https://www.youraspire.com/industries/landscape-business-software/estimating"
   ],
   "best_for": "Landscape companies with $1M+ in annual revenue that want estimating, job costing and purchasing in one system with unlimited users",
   "starting_price": "Not published (quote only; tiers by annual revenue, unlimited users)",
@@ -1553,7 +1555,7 @@
    "Plans are aimed at companies with $1M+ annual revenue",
    "Payments, payroll and GPS fleet management quoted separately"
   ],
-  "last_verified": "2026-11-21"
+  "last_verified": "2026-11-29"
  },
  {
   "slug": "zenmaid",
