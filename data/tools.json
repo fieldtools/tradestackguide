@@ -8,7 +8,14 @@
   "seo_title": "Jobber Features, Pros & Cons (2026)",
   "name": "Jobber",
   "website": "https://www.getjobber.com/",
-  "trades": ["pool", "pest", "lawn", "window", "pressure", "cleaning"],
+  "trades": [
+   "pool",
+   "pest",
+   "lawn",
+   "window",
+   "pressure",
+   "cleaning"
+  ],
   "free_trial": "14 days on Grow plan, no credit card",
   "contract": "Monthly no-commitment, monthly with 1-year commitment, or annual prepaid (non-refundable)",
   "plans": [
@@ -82,7 +89,14 @@
   "seo_title": "Housecall Pro Features, Pros & Cons (2026)",
   "name": "Housecall Pro",
   "website": "https://www.housecallpro.com/",
-  "trades": ["pool", "pest", "lawn", "window", "pressure", "cleaning"],
+  "trades": [
+   "pool",
+   "pest",
+   "lawn",
+   "window",
+   "pressure",
+   "cleaning"
+  ],
   "free_trial": "14 days on MAX plan, no credit card",
   "contract": "No long-term contract required",
   "plans": [
@@ -193,7 +207,7 @@
    "Basic routing capped at 25 stops",
    "SMS is an extra $5/mo plus credit packs"
   ],
-  "last_verified": "2026-11-24"
+  "last_verified": "2026-11-30"
  },
  {
   "slug": "skimmer",
@@ -255,7 +269,7 @@
    "Pool-only",
    "Card processing rate and annual pricing not published"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-30",
   "add_ons": "Service Texts $0.029/message (Getting Started; included on Scaling Up and Enterprise), AI Phone $99/mo, Marketing Suite $150/mo, Bookkeeping from $198/mo (all three on every plan), CRM Integrations $49/mo and Google Calendar $25/mo (Getting Started and Scaling Up; included on Enterprise)"
  },
  {
@@ -747,7 +761,12 @@
   "slug": "bookingkoala",
   "name": "BookingKoala",
   "website": "https://bookingkoala.com/",
-  "trades": ["window", "pool", "lawn", "cleaning"],
+  "trades": [
+   "window",
+   "pool",
+   "lawn",
+   "cleaning"
+  ],
   "free_trial": "14 days (pricing page FAQ: charged only after the trial ends; switch plans during it); 30 days when signing up through a BookingKoala affiliate link, per bookingkoala.com/30-days/. Card requirement: unknown",
   "contract": "No contracts or commitments; cancel any time from inside your account. No setup fee. Annual billing: not published",
   "plans": [
@@ -904,7 +923,7 @@
    "$65/mo per active field tech adds up as you hire",
    "Trial length, contract terms and card fees not published"
   ],
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-30"
  },
  {
   "slug": "pool-office-manager",
@@ -954,7 +973,7 @@
    "Highest one-user price of the pool tools we track ($125/mo)",
    "QuickBooks sync (+$25/mo) and texting (from $10/mo) are paid add-ons"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-30",
   "add_ons": "QuickBooks Online sync +$25/mo; customer texting from $10/mo plus usage; video storage +$25/mo (roughly 1,000-2,000 short videos)"
  },
  {
@@ -1161,7 +1180,7 @@
    "$3 per location is more per pool than Skimmer's $2 Scaling Up rate",
    "Route optimization not on the free plan"
   ],
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-11-30"
  },
  {
   "slug": "paythepoolman",
@@ -1204,7 +1223,7 @@
    "ACH and Apple/Google Pay need the $25/mo customer app add-on",
    "Payroll sign-up fee and text credit prices not published"
   ],
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-11-30"
  },
  {
   "slug": "squeegee",
@@ -1563,7 +1582,9 @@
   "slug": "zenmaid",
   "name": "ZenMaid",
   "website": "https://www.zenmaid.com/",
-  "trades": ["cleaning"],
+  "trades": [
+   "cleaning"
+  ],
   "free_trial": "14 days on every plan (pricing page FAQ: no hidden fees). Card requirement: unknown",
   "contract": "Month to month, no signature; cancel anytime from account settings (plan stays active to the end of the billing period). Annual plans available on request (price not published)",
   "plans": [
@@ -1617,7 +1638,9 @@
   "slug": "launch27",
   "name": "Launch27",
   "website": "https://www.launch27.com/",
-  "trades": ["cleaning"],
+  "trades": [
+   "cleaning"
+  ],
   "free_trial": "14 days (\"14-Day Risk-Free Trial\" on the pricing page). Card requirement: unknown",
   "contract": "Monthly or annual (annual saves 15%); cancellation terms not published on the pricing page",
   "plans": [
@@ -1670,7 +1693,9 @@
   "slug": "maidily",
   "name": "Maidily",
   "website": "https://www.maidily.com/",
-  "trades": ["cleaning"],
+  "trades": [
+   "cleaning"
+  ],
   "free_trial": "Free plan forever (up to 10 jobs/month, no credit card); every paid plan has a free trial (length not published)",
   "contract": "No contracts or cancellation fees; monthly or annual (Start $290/yr, Grow $490/yr, Scale $990/yr; about 17% off)",
   "plans": [
@@ -1729,7 +1754,10 @@
   "slug": "markate",
   "name": "Markate",
   "website": "https://www.markate.com/",
-  "trades": ["pressure", "window"],
+  "trades": [
+   "pressure",
+   "window"
+  ],
   "free_trial": "14 days, full access, no credit card required",
   "contract": "No contract; month-to-month or annual (save 8%). No refunds for early cancellation within a billing period",
   "plans": [
@@ -1771,5 +1799,122 @@
   ],
   "add_ons": "Online booking $10/mo, proposal templates $10/mo, automated review requests $10/mo, website lead form $10/mo, CompanyCam $10/mo, branded customer portal $10/mo, Zapier $10/mo, own phone number $10/mo, API $50/mo, AI receptionist $1/call, SMS drip 10¢/SMS",
   "last_verified": "2026-11-26"
+ },
+ {
+  "slug": "lawnmanage",
+  "name": "LawnManage",
+  "website": "https://www.lawnmanage.com/",
+  "trades": [
+   "lawn"
+  ],
+  "free_trial": "Free plan (1 user, no time limit, no credit card); every new account also gets a 14-day free trial of all features",
+  "contract": "Plans are billed monthly; cancel at any time; no hidden fees or one-time setup costs",
+  "plans": [
+   {
+    "name": "Free",
+    "users": "1 user login",
+    "monthly_no_commit": "$0/mo",
+    "annual": "Free (no time limit)"
+   },
+   {
+    "name": "Starter",
+    "users": "1 user login",
+    "monthly_no_commit": "$29/mo",
+    "annual": "unknown (pricing page lists monthly prices only)"
+   },
+   {
+    "name": "Pro",
+    "users": "2-5 user logins",
+    "monthly_no_commit": "$49/mo",
+    "annual": "unknown (pricing page lists monthly prices only)"
+   },
+   {
+    "name": "Enterprise",
+    "users": "6-25 user logins",
+    "monthly_no_commit": "$89/mo",
+    "annual": "unknown (pricing page lists monthly prices only)"
+   }
+  ],
+  "extra_user": "No per-user fees; plan price is flat within the published login range (Free/Starter 1 user, Pro 2-5, Enterprise 6-25)",
+  "card_fee": "3.9% + 30¢ on the Free plan; 2.9% + 30¢ on paid plans. Bank transfer (ACH) is not available (free-plan page).",
+  "routing": "Automatic/optimized routing and plotted map view of customers on Pro and Enterprise; not on Free or Starter",
+  "quickbooks": "QuickBooks Sync on Pro and Enterprise",
+  "chemical_tracking": "Chemical tracking on Enterprise",
+  "online_booking": "unknown (customer portal and online estimates/invoices/payments are listed; self-serve online booking is not stated on the pricing or free-plan pages)",
+  "rating": "unknown",
+  "sources": [
+   "https://www.lawnmanage.com/pricing",
+   "https://www.lawnmanage.com/free-lawn-care-software",
+   "https://www.lawnmanage.com/"
+  ],
+  "best_for": "Solo lawn care operators who want a free, no-ads plan, or small crews that want one flat price for 2-25 users",
+  "starting_price": "Free (1 user); paid from $29/mo (Starter)",
+  "pros": [
+   "Free plan with no time limit and no credit card",
+   "Flat $49/mo for 2-5 users and $89/mo for 6-25 users, with no per-user fees",
+   "14-day trial of all features on every new account"
+  ],
+  "cons": [
+   "Free plan has one user login and a 3.9% + 30¢ card fee",
+   "Optimized routing and QuickBooks sync start on Pro ($49/mo)",
+   "No self-serve customer import yet; ACH payments not available"
+  ],
+  "last_verified": "2026-11-30"
+ },
+ {
+  "slug": "lawnager",
+  "name": "Lawnager",
+  "website": "https://www.lawnager.com/",
+  "trades": [
+   "lawn"
+  ],
+  "free_trial": "Starter plan is free forever, no credit card required to start; paid-plan trial length is not stated on the pricing page (the account and billing help page, last updated June 20, 2026, lists a 14-day free trial on paid plans)",
+  "contract": "No contracts and no cancellation fees; upgrade, downgrade or cancel anytime. Annual plans are cancellable with a prorated refund. Early-adopter pricing: lock in your rate for life (pricing page).",
+  "plans": [
+   {
+    "name": "Starter",
+    "users": "1 crew member",
+    "monthly_no_commit": "Free",
+    "annual": "Free"
+   },
+   {
+    "name": "Growth",
+    "users": "Unlimited crew members",
+    "monthly_no_commit": "$49/mo",
+    "annual": "$41/mo billed $490/yr (pay 10 months, get 12; +20% more credits)"
+   },
+   {
+    "name": "Pro",
+    "users": "Unlimited crew members",
+    "monthly_no_commit": "$99/mo",
+    "annual": "$83/mo billed $990/yr (pay 10 months, get 12; +20% more credits)"
+   }
+  ],
+  "extra_user": "No per-seat fees; Starter is limited to 1 crew member, Growth and Pro include unlimited crew members",
+  "card_fee": "unknown (Stripe online payments are listed; processing rates are not published on the pricing page)",
+  "routing": "Smart Schedule (AI routing): 3 runs/month on Starter, unlimited on Growth and Pro. Crew GPS time tracking on Growth and Pro.",
+  "quickbooks": "QuickBooks sync on Growth and Pro",
+  "chemical_tracking": "unknown (not listed on the pricing page)",
+  "online_booking": "Customer portal on every plan; self-serve online booking is not stated on the pricing page (unknown)",
+  "rating": "unknown",
+  "add_ons": "If you exceed included credits, overage rates on the account and billing help page (last updated June 20, 2026) are $0.50 per AI action and $0.02 per SMS. Credit allowances: Starter 5 AI actions / 50 SMS / 3 routing runs per month; Growth 60 AI actions / 600 SMS / unlimited routing; Pro unlimited AI actions / 2,400 SMS / unlimited routing (pricing page). Annual billing includes 20% more credits.",
+  "sources": [
+   "https://www.lawnager.com/pricing",
+   "https://www.lawnager.com/",
+   "https://www.lawnager.com/help/account-billing"
+  ],
+  "best_for": "Lawn care operators who want a free start and a flat $49/mo plan with unlimited crew members",
+  "starting_price": "Free (Starter, 1 crew member); Growth $49/mo or $41/mo billed annually",
+  "pros": [
+   "Starter plan is free forever, no credit card required to start",
+   "Growth is $49/mo with unlimited crew members and no per-seat fees",
+   "No contracts or cancellation fees; annual billing is a prorated refund if you cancel"
+  ],
+  "cons": [
+   "Starter is limited to 1 crew member, 2 recurring schedules, 3 AI routing runs/month and 100 photos",
+   "Payment processing rates are not published",
+   "Chemical tracking is not listed on the pricing page"
+  ],
+  "last_verified": "2026-11-30"
  }
 ]

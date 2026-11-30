@@ -214,5 +214,15 @@
     "url": "https://www.markate.com/",
     "program": "No affiliate program confirmed (Markate's Refer & Earn gives account credits to users only); plain link",
     "status": "plain"
+  },
+  "lawnmanage": {
+    "url": "https://www.lawnmanage.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "lawnager": {
+    "url": "https://www.lawnager.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
   }
 }
