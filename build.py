@@ -127,7 +127,8 @@ def toolcard(x, full=False):
             f'<div class="actions">{cta}<a class="btn2" href="/tools/{x["slug"]}/">Pricing details</a></div>'
             f'<p class="src">Source: <a href="{e(x["sources"][0])}" rel="nofollow">vendor pricing page</a> · verified {x.get("last_verified") or LC}</p></article>')
 def trustbar(d=None):
-    return f'<p class="trust"><span>✔ Last verified {d or LC}</span><span>✔ Prices linked to vendor sources</span><span><a href="/about/">✔ Our methodology</a></span><span><a href="/disclosure/">Affiliate disclosure</a></span></p><p class="note disc">We may earn a commission if you buy through some links on this site. It doesn&rsquo;t change our rankings. <a href="/disclosure/">Disclosure</a></p>'
+    date = f'<span>✔ Last verified {d}</span>' if d else ''
+    return f'<p class="trust">{date}<span>✔ Prices linked to vendor sources</span><span><a href="/about/">✔ Our methodology</a></span><span><a href="/disclosure/">Affiliate disclosure</a></span></p><p class="note disc">We may earn a commission if you buy through some links on this site. It doesn&rsquo;t change our rankings. <a href="/disclosure/">Disclosure</a></p>'
 def current_offers_html(tool_slugs):
     """Dated vendor promo notes. Omitted on or after each offer's remove_on. Never invent figures."""
     slugs = set(tool_slugs or [])
@@ -288,9 +289,154 @@ def first_commit(path):
     rel = str(Path(path).resolve().relative_to(R.resolve()))
     out = _git("log", "--diff-filter=A", "--follow", "--format=%cs", "--", rel).splitlines()
     return out[-1] if out else None
-def page_date(p):
-    ds = [d for d in [p.get("last_verified")] + [tools[s].get("last_verified") for s in p.get("tools", []) if s in tools] if d]
-    return min(ds) if ds else None
+# Honest per-page dates: never fall back to the site-wide last_checked for the
+# "Last verified" badge or Article dateModified. Internal-link-only edits and
+# {{promo}} wrappers do not bump the date.
+import difflib, calendar
+_MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
+_MONTHS.update({m.lower(): i for i, m in enumerate(calendar.month_abbr) if m})
+_VERBS = r"(?:re-?checked|checked|last verified|verified|updated|as of)"
+_GLUE = {"or","and","see","compare","our","the","a","an","for","plus","including","to","from","with","on","in","of","vs","versus","want","shortlist","picks","page","pages","guide","guides","tools","tool","software","also","start","here","looking","related","more","about","its","your","this","that","these","those","new","all","best","by","job","need","needs"}
+_INTERNAL_HREF = re.compile(r'<a\b[^>]*href="/(?!/)', re.I)
+_CONTENT_DATE_CACHE = {}
+
+def drop_promo_wrappers(text):
+    if not text or "{{promo" not in text:
+        return text or ""
+    def one(m):
+        return m.group(1).split("{{else}}")[0]
+    text = re.sub(r"\{\{promo:[^}]+\}\}(.*?)\{\{/promo\}\}", one, text, flags=re.S)
+    text = re.sub(r"\{\{promo_any:[^}]+\}\}(.*?)\{\{/promo_any\}\}", lambda m: m.group(1), text, flags=re.S)
+    return text
+
+def _is_minor_glue(s):
+    toks = re.findall(r"[A-Za-z0-9$%+\-]+", re.sub(r"<[^>]+>", " ", s or ""))
+    return all(tok.lower() in _GLUE for tok in toks)
+
+def _sentences(html):
+    return [p.strip() for p in re.split(r"(?<=[.!])\s+|</p>|<p[^>]*>", html or "") if p.strip()]
+
+def _see_also_sentence(s):
+    if _is_minor_glue(s):
+        return True
+    return bool(_INTERNAL_HREF.search(s)) and not re.search(r"\$\d", s)
+
+def _link_only_html(old, new):
+    if old == new:
+        return True
+    old, new = drop_promo_wrappers(old), drop_promo_wrappers(new)
+    if old == new:
+        return True
+    changed = (set(_sentences(old)) ^ set(_sentences(new)))
+    return bool(changed) and all(_see_also_sentence(s) for s in changed)
+
+def _link_only_obj(old, new):
+    if old == new:
+        return True
+    if type(old) is not type(new):
+        return False
+    if isinstance(old, list):
+        return len(old) == len(new) and all(_link_only_obj(a, b) for a, b in zip(old, new))
+    if isinstance(old, dict):
+        old = {k: v for k, v in old.items() if k not in ("last_verified", "verified")}
+        new = {k: v for k, v in new.items() if k not in ("last_verified", "verified")}
+        if set(old) != set(new):
+            return False
+        for k in old:
+            if old[k] == new[k]:
+                continue
+            if k in ("last_verified","verified","title","h1","seo_title","seo_h1","keyword","type","tools","trades","name","starting_price","plans","sources","slug"):
+                return False
+            if k == "faq":
+                if not _link_only_obj(old[k], new[k]):
+                    return False
+                continue
+            if isinstance(old[k], str) and isinstance(new[k], str):
+                if not _link_only_html(old[k], new[k]):
+                    return False
+            elif not _link_only_obj(old[k], new[k]):
+                return False
+        return True
+    if isinstance(old, str) and isinstance(new, str):
+        return _link_only_html(old, new)
+    return False
+
+def content_commit_date(path):
+    """Latest commit that changed this file's content, skipping internal-link-only edits."""
+    if not GIT_OK:
+        return None
+    rel = str(Path(path).resolve().relative_to(R.resolve()))
+    if rel in _CONTENT_DATE_CACHE:
+        return _CONTENT_DATE_CACHE[rel]
+    log = _git("log", "--format=%H %cs", "--", rel)
+    result = None
+    if log:
+        rows = [ln.split(" ", 1) for ln in log.splitlines() if ln]
+        for sha, day in rows:
+            new, old = _git("show", f"{sha}:{rel}"), _git("show", f"{sha}^:{rel}")
+            if not old:
+                result = day
+                break
+            try:
+                if not _link_only_obj(json.loads(old), json.loads(new)):
+                    result = day
+                    break
+            except Exception:
+                result = day
+                break
+        else:
+            result = rows[-1][1] if rows else None
+    _CONTENT_DATE_CACHE[rel] = result
+    return result
+
+def extract_verification_dates(text):
+    """ISO or month-name dates tied to checked/verified/updated language. Never invent."""
+    if not text:
+        return []
+    found = []
+    for m in re.finditer(rf"{_VERBS}\b(?:[^0-9<]{{0,60}}?)(20\d{{2}}-\d{{2}}-\d{{2}})(?:\s*(?:to|through|–|-|and)\s*(20\d{{2}}-\d{{2}}-\d{{2}}))?", text, flags=re.I):
+        found.append(m.group(2) or m.group(1))
+    for m in re.finditer(
+        rf"{_VERBS}\b(?:[^A-Za-z0-9<]{{0,60}}?)(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(20\d{{2}})"
+        r"(?:\s*(?:to|through|–|-|and)\s*(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(20\d{{2}}))?",
+        text, flags=re.I):
+        mon = _MONTHS.get((m.group(4) or m.group(1)).lower())
+        day, year = (m.group(5), m.group(6)) if m.group(4) else (m.group(2), m.group(3))
+        if mon:
+            found.append(f"{int(year):04d}-{mon:02d}-{int(day):02d}")
+    for m in re.finditer(
+        r"between\s+(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{1,2})(?:st|nd|rd|th)?"
+        r"\s+and\s+(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})",
+        text, flags=re.I):
+        mon = _MONTHS.get(m.group(3).lower())
+        if mon:
+            found.append(f"{int(m.group(5)):04d}-{mon:02d}-{int(m.group(4)):02d}")
+    return [d for d in found if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", d)]
+
+def page_verified_date(p, pf=None):
+    """This page's verification / last content-change date. Never the site-wide last_checked."""
+    cands = [d for d in [p.get("last_verified"), p.get("verified")] if d]
+    faq = p.get("faq") or []
+    faq_text = " ".join(f"{q} {a}" for q, a in faq) if faq else ""
+    cands.extend(extract_verification_dates(f"{p.get('body','')} {faq_text}"))
+    if pf is not None:
+        d = content_commit_date(pf)
+        if d:
+            cands.append(d)
+    return max(cands) if cands else None
+
+def with_offers_after_intro(body_html, offers_html):
+    """Render offer notes below the intro (content before the first h2), not above it."""
+    if not offers_html:
+        return body_html
+    m = re.search(r"<h2\b", body_html or "", flags=re.I)
+    if not m:
+        return f"{body_html}{offers_html}"
+    return f"{body_html[:m.start()]}{offers_html}{body_html[m.start():]}"
+
+
+def page_date(p, pf=None):
+    return page_verified_date(p, pf)
 REL_TYPES = {"compare", "vs", "alternatives", "pricing"}
 def related(p, k=4):
     mine = set(p.get("tools", [])) - EXCLUDE_SIMILAR
@@ -352,8 +498,8 @@ def build():
         path = f"/trades/{t['slug']}/"
         lm(path, gitdate(D/"trades.json"), *[x.get("last_verified") for x in ts])
         write(path, layout(path, (t["seo_title"].replace("{n}", str(len(ts))) if t.get("seo_title") else fit_title(f"{t['name']} Business Software: Tools, Prices & Comparisons ({LC[:4]})", f"{t['name']} Business Software: {len(ts)} Tools Compared ({LC[:4]})")),
-            (t["seo_description"].replace("{n}", str(len(ts))) if t.get("seo_description") else None) or fit_desc(f"{t['name']} software compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {LC}."),
-            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar()}{current_offers_html([x['slug'] for x in ts])}<h2>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
+            (t["seo_description"].replace("{n}", str(len(ts))) if t.get("seo_description") else None) or fit_desc(f"{t['name']} software compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {t.get('last_verified') or LC}."),
+            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(t.get('last_verified'))}{current_offers_html([x['slug'] for x in ts])}<h2>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
             [crumbs([("Home","/"),(t["name"],path)])]))
     PIMG = {slug: k for _, slug, k in page_targets()}
     # tools
@@ -362,16 +508,16 @@ def build():
         plans = "".join(f"<tr><td>{p['name']}</td><td>{p['users']}</td><td>{p['monthly_no_commit']}</td><td>{p['annual']}</td></tr>" for p in x["plans"])
         key = x["slug"].replace("-","")
         cta = afflink(key, f"Visit {x['name']}") if key in aff else ""
-        write(path, layout(path, tool_title(x), x.get("seo_description") or f"{x['name']} plans, prices, trial and key features from the vendor's public pricing page, last checked {LC}.",
-            f"{pic(PIMG['tools/'+x['slug']])}<h1>{e(x.get('seo_h1') or x['name']+': pricing and features')}</h1>{trustbar(x.get('last_verified'))}{tool_lead(x)}{current_offers_html([x['slug']])}<div class='summary card'><p class='bf'><span class='lbl'>Best for</span> {e(x.get('best_for','unknown'))}</p><p class='price'><span class='lbl'>Starting price</span> {e(x.get('starting_price','unknown'))}</p>{proscons(x)}<div class='actions'>{cta}</div></div><h2>Plans</h2><div class='tw' tabindex='0' role='region' aria-label='Plans table'><table><tr><th>Plan</th><th>Users</th><th>Monthly</th><th>Annual</th></tr>{plans}</table></div>"+(f"<h2>Who it's for</h2>{x['who_html']}" if x.get('who_html') else "")+(f"<h2>How it compares</h2>{render(x['compare_html'])}" if x.get('compare_html') else "")+f"<h2>Key facts</h2><ul class='facts'><li>Trial: {x['free_trial']}</li><li>Contract: {x['contract']}</li><li>Extra users/units: {x['extra_user']}</li>"+(f"<li>Add-ons: {e(x['add_ons'])}</li>" if x.get('add_ons') else "")+f"<li>Routing: {x['routing']}</li><li>Payments: {x['card_fee']}</li><li>Rating: {x['rating']}</li></ul><p>Sources: "+" ".join(f'<a href="{s}" rel="nofollow">{s}</a>' for s in x['sources'])+"</p>"+(("<h2>Guides featuring "+x['name']+"</h2><ul>"+"".join(f'<li><a href="/{p["slug"]}/">{e(p["h1"])}</a></li>' for p in pages if x['slug'] in p.get('tools',[]))+"</ul>") if any(x['slug'] in p.get('tools',[]) for p in pages) else "")+similar(x)+f"<div class='actions'>{cta}</div>"+SIGNUP,
+        write(path, layout(path, tool_title(x), x.get("seo_description") or f"{x['name']} plans, prices, trial and key features from the vendor's public pricing page, last checked {x.get('last_verified') or LC}.",
+            f"{pic(PIMG['tools/'+x['slug']])}<h1>{e(x.get('seo_h1') or x['name']+': pricing and features')}</h1>{trustbar(x.get('last_verified'))}{tool_lead(x)}<div class='summary card'><p class='bf'><span class='lbl'>Best for</span> {e(x.get('best_for','unknown'))}</p><p class='price'><span class='lbl'>Starting price</span> {e(x.get('starting_price','unknown'))}</p>{proscons(x)}<div class='actions'>{cta}</div></div>{current_offers_html([x['slug']])}<h2>Plans</h2><div class='tw' tabindex='0' role='region' aria-label='Plans table'><table><tr><th>Plan</th><th>Users</th><th>Monthly</th><th>Annual</th></tr>{plans}</table></div>"+(f"<h2>Who it's for</h2>{x['who_html']}" if x.get('who_html') else "")+(f"<h2>How it compares</h2>{render(x['compare_html'])}" if x.get('compare_html') else "")+f"<h2>Key facts</h2><ul class='facts'><li>Trial: {x['free_trial']}</li><li>Contract: {x['contract']}</li><li>Extra users/units: {x['extra_user']}</li>"+(f"<li>Add-ons: {e(x['add_ons'])}</li>" if x.get('add_ons') else "")+f"<li>Routing: {x['routing']}</li><li>Payments: {x['card_fee']}</li><li>Rating: {x['rating']}</li></ul><p>Sources: "+" ".join(f'<a href="{s}" rel="nofollow">{s}</a>' for s in x['sources'])+"</p>"+(("<h2>Guides featuring "+x['name']+"</h2><ul>"+"".join(f'<li><a href="/{p["slug"]}/">{e(p["h1"])}</a></li>' for p in pages if x['slug'] in p.get('tools',[]))+"</ul>") if any(x['slug'] in p.get('tools',[]) for p in pages) else "")+similar(x)+f"<div class='actions'>{cta}</div>"+SIGNUP,
             [crumbs([("Home","/"),(x["name"],path)]),{**{"@context":"https://schema.org","@type":"SoftwareApplication","name":x["name"],"applicationCategory":"BusinessApplication","url":x["website"]}, **({"offers": offer(x)} if offer(x) else {})}]))
     # articles
     for pf, p in zip(PAGE_FILES, pages):
-        path = f"/{p['slug']}/"; lm(path, gitdate(pf), p.get("last_verified"))
+        path = f"/{p['slug']}/"; vd = page_verified_date(p, pf); lm(path, gitdate(pf), vd)
         faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q,a in p.get("faq",[]))
-        sch = [crumbs([("Home","/"),(p["h1"],path)]),{"@context":"https://schema.org","@type":"Article","headline":p["h1"],"dateModified":p.get("last_verified",LC),"datePublished":first_commit(pf) or TODAY,"image":f"{BASE}/img/{IMG.get(PIMG[p['slug']], IMG['hero'])[0]}","author":{"@type":"Organization","name":site["name"]},"publisher":{"@type":"Organization","name":site["name"],"url":BASE+"/"}}]
+        sch = [crumbs([("Home","/"),(p["h1"],path)]),{"@context":"https://schema.org","@type":"Article","headline":p["h1"],"dateModified":vd or first_commit(pf) or TODAY,"datePublished":first_commit(pf) or TODAY,"image":f"{BASE}/img/{IMG.get(PIMG[p['slug']], IMG['hero'])[0]}","author":{"@type":"Organization","name":site["name"]},"publisher":{"@type":"Organization","name":site["name"],"url":BASE+"/"}}]
         if p.get("faq"): sch.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p["faq"]]})
-        write(path, layout(path, p["title"], p["description"], f"{pic(PIMG[p['slug']])}<h1>{e(p['h1'])}</h1>{trustbar(p.get('last_verified'))}{current_offers_html(p.get('tools') or [])}{render(p['body'])}" + related(p) + (f"<h2>FAQ</h2>{faq}" if faq else "") + ("" if "buttondown" in json.dumps(p) else SIGNUP), sch))
+        write(path, layout(path, p["title"], p["description"], f"{pic(PIMG[p['slug']])}<h1>{e(p['h1'])}</h1>{trustbar(vd)}{with_offers_after_intro(render(p['body']), current_offers_html(p.get('tools') or []))}" + related(p) + (f"<h2>FAQ</h2>{faq}" if faq else "") + ("" if "buttondown" in json.dumps(p) else SIGNUP), sch))
     build_directory()
     build_404()
     shutil.copytree(R/"static/.well-known", OUT/".well-known"); (OUT/".nojekyll").write_text("")
