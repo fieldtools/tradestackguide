@@ -55,7 +55,9 @@
    "https://help.getjobber.com/en/articles/create-a-recurring-job/",
    "https://www.getjobber.com/features/invoicing/",
    "https://www.getjobber.com/industries/pool-service-software/",
-   "https://www.getjobber.com/features/quotes/"
+   "https://www.getjobber.com/features/quotes/",
+   "https://www.getjobber.com/industries/lawn-care-software/",
+   "https://www.getjobber.com/features/route-optimization/"
   ],
   "best_for": "Mixed recurring and one-off jobs across any trade",
   "starting_price": "$29/mo billed annually (Core, 1 user); $49/mo monthly",
@@ -68,7 +70,7 @@
    "Extra users $29/mo each",
    "Chemical/material tracking not listed on pricing page"
   ],
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-11-30",
   "add_ons": "Marketing Suite $99/mo, Receptionist (AI) $29/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -413,7 +415,7 @@
   ],
   "extra_user": "$25/mo per additional user on every plan, up to 100",
   "card_fee": "Payment processing fees are separate from the subscription (rates not listed on the pricing page)",
-  "routing": "Route optimization on Elite and Max",
+  "routing": "Route optimization & route density, Atlas Routing and EmployeeHub live GPS on Elite and Max; crew creation/scheduling/tracking on Max",
   "quickbooks": "QuickBooks integration (Pro and up)",
   "chemical_tracking": "Chemical tracking (Pro and up)",
   "online_booking": "Online booking & self-scheduling (Elite and Max)",
@@ -435,7 +437,7 @@
    "AI Website Builder is a $34.99/mo add-on except on Max"
   ],
   "add_ons": "AI Website Builder $34.99/mo on Essentials, Beginner, Pro and Elite (included on Max); extra storage +100 GB $9.99/mo, +500 GB $34.99/mo, +2 TB $99.99/mo",
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-11-30",
   "recurring_billing": "Recurring jobs, recurring billing (invoice subscriptions), deposits and partial payments, card on file and built-in weather forecasts on every plan; mass invoicing from Beginner; assigning jobs to team members from Pro"
  },
  {
@@ -469,7 +471,7 @@
   ],
   "extra_user": "unknown (no per-user price published)",
   "card_fee": "Stripe fees plus a 1% Yardbook fee on free/trial accounts; Yardbook fee waived on Business and Enterprise",
-  "routing": "Routing on Starter (free)",
+  "routing": "Routing on Starter (free); features page lists route optimization by shortest distance (plan not stated) and Optimize Routes XL beta up to 100 stops; GPS tracking on Business",
   "quickbooks": "QuickBooks sync (Enterprise only)",
   "chemical_tracking": "Chemical tracking listed; multi-step chemical programs on Business and up",
   "online_booking": "unknown (customized lead capture on Business)",
@@ -492,7 +494,7 @@
    "QuickBooks sync only on Enterprise ($49.99/mo annual)",
    "Pricing page lists web, desktop and Android app access (no iOS mentioned); month-to-month prices not published"
   ],
-  "last_verified": "2026-11-29"
+  "last_verified": "2026-11-30"
  },
  {
   "slug": "service-autopilot",
@@ -841,7 +843,7 @@
   ],
   "extra_user": "Employee logins included per plan (0 / 3 / 7 / 15); extra-login price not published",
   "card_fee": "unknown (card payments on all plans; ACH included from Grow; rates not published)",
-  "routing": "Optimized routes and route analytics included on Grow and Plus (add-on on Solo/Startup, price not published)",
+  "routing": "Routing (analytics panel) and optimized routes included on Grow and Plus; optimized routes and bulk scheduling are add-ons on Solo/Startup (price not published); live location tracking from Startup",
   "quickbooks": "QuickBooks Sync included on Plus; add-on on Solo, Startup and Grow (price not published)",
   "chemical_tracking": "Multi-step chemical programs on Grow and Plus",
   "online_booking": "Work requests (online lead capture) from Startup",
@@ -860,7 +862,7 @@
    "Solo capped at 25 customers",
    "QuickBooks Sync is an add-on below Plus (price not published)"
   ],
-  "last_verified": "2026-11-16",
+  "last_verified": "2026-11-30",
   "add_ons": "Text messaging: included on Plus; $25/mo add-on on other plans (first 1,000 texts/mo included, then $0.03 per text)"
  },
  {
