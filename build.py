@@ -243,7 +243,7 @@ def build_directory():
 
 def build_404():
     """Branded 404 page -> dist/404.html (served by GitHub Pages for missing URLs). Not in sitemap; noindex."""
-    links = "".join(f'<li><a href="/trades/{t["slug"]}/">{t["name"]} software</a></li>' for t in trades)
+    links = "".join(f'<li><a href="/trades/{t["slug"]}/">{trade_phrase(t)}</a></li>' for t in trades)
     body = (f"<h1>Page not found</h1><p class='lead'>Sorry, we couldn't find that page. It may have moved or never existed.</p>"
             f"<p><a class='cta' href='/'>Go to the homepage</a></p><h2>Main sections</h2><ul>{links}"
             f"<li><a href='/about/'>Methodology</a></li><li><a href='/disclosure/'>Affiliate disclosure</a></li></ul>")
@@ -437,6 +437,27 @@ def with_offers_after_intro(body_html, offers_html):
 
 def page_date(p, pf=None):
     return page_verified_date(p, pf)
+
+FLAGSHIP = {  # trade key -> guide whose tool list is the hub shortlist
+    "pool": "best/pool-service-software",
+    "pest": "best/pest-control-software",
+    "lawn": "best/lawn-care-software",
+    "window": "best/window-cleaning-software",
+    "pressure": "best/pressure-washing-software",
+    "cleaning": "best/house-cleaning-business-software",
+}
+def trade_phrase(t):
+    """Lowercase common noun, e.g. 'pool service software' (not 'Pool Service software')."""
+    return f"{t['name'].lower()} software"
+def hub_featured(t, all_ts):
+    """Most relevant tools for a hub: the flagship guide's list, in that order. Others are linked, not dumped."""
+    flag = next((p for p in pages if p["slug"] == FLAGSHIP.get(t["key"])), None)
+    slugs = [s for s in (flag.get("tools") or []) if s in tools and t["key"] in tools[s]["trades"]] if flag else []
+    featured = [tools[s] for s in slugs]
+    rest = [x for x in all_ts if x["slug"] not in slugs] if slugs else []
+    if not featured:
+        featured, rest = list(all_ts), []
+    return featured, rest
 REL_TYPES = {"compare", "vs", "alternatives", "pricing"}
 def related(p, k=4):
     mine = set(p.get("tools", [])) - EXCLUDE_SIMILAR
@@ -471,7 +492,7 @@ def build():
     _k=(R/"static/indexnow-key.txt").read_text().strip(); (OUT/f"{_k}.txt").write_text(_k)
     OG.update({pth: k for pth, _, k in page_targets()}); OG.update({f'/trades/{t["slug"]}/': t['key'] for t in trades if t['key'] in IMG})
     # home
-    cards = "".join(f'<li><a class="card trade" href="/trades/{t["slug"]}/">{icon(t["key"])}<span>{t["name"]} software</span></a></li>' for t in trades)
+    cards = "".join(f'<li><a class="card trade" href="/trades/{t["slug"]}/">{icon(t["key"])}<span>{trade_phrase(t)}</span></a></li>' for t in trades)
     arts = "".join(f'<li><a class="card guide" href="/{p["slug"]}/"><span class="tag">{e(p.get("type","guide")).title()}</span>{e(p["h1"])}</a></li>' for p in pages)
     tcards = "".join(toolcard(x) for x in tools.values())
     write("/", layout("/", f"{site['name']}: Pool, Pest, Lawn & Cleaning Software",
@@ -492,14 +513,16 @@ def build():
 <h2>Questions</h2><p>Email <a href="mailto:jacob@tradestackguide.com">jacob@tradestackguide.com</a>. Last updated {LC}.</p>"""))
     # trades
     for t in trades:
-        ts = [x for x in tools.values() if t["key"] in x["trades"]]
+        all_ts = [x for x in tools.values() if t["key"] in x["trades"]]
+        ts, rest = hub_featured(t, all_ts)
         rel = "".join(f'<li><a href="/{p["slug"]}/">{e(p["h1"])}</a></li>' for p in pages if t["key"] in p["trades"])
         li = "".join(f'<li><a href="/tools/{x["slug"]}/">{x["name"]}</a>: from {x["plans"][0]["monthly_no_commit"]}</li>' for x in ts)
+        more = (f"<h2>Other tools we track</h2><p>These also list {trade_phrase(t)} on this site. See each tool page for sourced prices.</p><ul>" + "".join(f'<li><a href="/tools/{x["slug"]}/">{x["name"]}</a>: {e(x.get("starting_price") or "unknown")}</li>' for x in rest) + "</ul>") if rest else ""
         path = f"/trades/{t['slug']}/"
-        lm(path, gitdate(D/"trades.json"), *[x.get("last_verified") for x in ts])
-        write(path, layout(path, (t["seo_title"].replace("{n}", str(len(ts))) if t.get("seo_title") else fit_title(f"{t['name']} Business Software: Tools, Prices & Comparisons ({LC[:4]})", f"{t['name']} Business Software: {len(ts)} Tools Compared ({LC[:4]})")),
-            (t["seo_description"].replace("{n}", str(len(ts))) if t.get("seo_description") else None) or fit_desc(f"{t['name']} software compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {t.get('last_verified') or LC}."),
-            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(t.get('last_verified'))}{current_offers_html([x['slug'] for x in ts])}<h2>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
+        lm(path, gitdate(D/"trades.json"), t.get("last_verified"), *[x.get("last_verified") for x in all_ts])
+        write(path, layout(path, (t["seo_title"].replace("{n}", str(len(all_ts))) if t.get("seo_title") else fit_title(f"{trade_phrase(t).title()}: Tools, Prices & Comparisons ({LC[:4]})", f"{trade_phrase(t).title()}: {len(all_ts)} Tools Compared ({LC[:4]})")),
+            (t["seo_description"].replace("{n}", str(len(all_ts))) if t.get("seo_description") else None) or fit_desc(f"{trade_phrase(t)} compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {t.get('last_verified') or LC}."),
+            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e((t.get('h1') or trade_phrase(t)).replace('{n}', str(len(all_ts))))}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(t.get('last_verified'))}{current_offers_html([x['slug'] for x in ts])}<h2>Start here</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + more + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
             [crumbs([("Home","/"),(t["name"],path)])]))
     PIMG = {slug: k for _, slug, k in page_targets()}
     # tools
