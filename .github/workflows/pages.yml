@@ -2,6 +2,8 @@ name: Deploy to GitHub Pages
 on:
   push: {branches: [main]}
   workflow_dispatch:
+  schedule:
+    - cron: "15 8 * * *"  # 08:15 UTC = 12:15 a.m. PT, so dated promo notes drop after they end
 permissions: {contents: read, pages: write, id-token: write}
 concurrency: {group: pages, cancel-in-progress: true}
 jobs:
