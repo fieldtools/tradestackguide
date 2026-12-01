@@ -48,7 +48,7 @@
   "card_fee": "2.9% + 30¢ online; 2.7% + 30¢ Tap to Pay; ACH 1%; instant payouts +1%",
   "routing": "Routing (route optimization) and GPS tracking on Connect and up; not on Core",
   "quickbooks": "QuickBooks Online only, from Connect up; one-way sync Jobber to QBO (clients, products/services, invoices, payments, timesheets); no QuickBooks Desktop sync",
-  "chemical_tracking": "unknown",
+  "chemical_tracking": "Yes - Chemical Tracking on Connect, Grow and Plus (not Core); records chemical, EPA registration number, applicator license, weather; CSV export; web only, not in the mobile app",
   "online_booking": "Yes",
   "rating": "unknown",
   "sources": [
@@ -64,7 +64,9 @@
    "https://www.getjobber.com/industries/pool-service-software/",
    "https://www.getjobber.com/features/quotes/",
    "https://www.getjobber.com/industries/lawn-care-software/",
-   "https://www.getjobber.com/features/route-optimization/"
+   "https://www.getjobber.com/features/route-optimization/",
+   "https://www.getjobber.com/industries/pest-control-software/",
+   "https://help.getjobber.com/en/articles/chemical-tracking/"
   ],
   "best_for": "Mixed recurring and one-off jobs across any trade",
   "starting_price": "$29/mo billed annually (Core, 1 user); $49/mo monthly",
@@ -75,9 +77,9 @@
   ],
   "cons": [
    "Extra users $29/mo each",
-   "Chemical/material tracking not listed on pricing page"
+   "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-01",
   "add_ons": "Marketing Suite $99/mo, Receptionist (AI) $29/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -123,7 +125,7 @@
   "card_fee": "From 2.59%; bank payments 1%",
   "routing": "Routes on Essentials; route optimization on MAX",
   "quickbooks": "QuickBooks Online sync listed from Essentials up (pricing page); Housecall Pro's QuickBooks page says it also integrates with QuickBooks Desktop (plan not stated) and pushes invoices, customers, line items and payments",
-  "chemical_tracking": "unknown",
+  "chemical_tracking": "No dedicated chemical-application tracking: its pest control page says its checklists \"do not replace dedicated chemical-application tracking\"",
   "online_booking": "Yes (all plans)",
   "rating": "unknown",
   "sources": [
@@ -132,7 +134,8 @@
    "https://www.housecallpro.com/features/mobile-app/",
    "https://www.housecallpro.com/industries/snow-removal-software/",
    "https://www.housecallpro.com/features/quickbooks/",
-   "https://www.housecallpro.com/industries/pressure-washing-software/"
+   "https://www.housecallpro.com/industries/pressure-washing-software/",
+   "https://www.housecallpro.com/industries/pest-control-software/"
   ],
   "best_for": "Small teams wanting users included in the plan",
   "starting_price": "$59/mo billed annually (Basic, 1 user); $79/mo monthly",
@@ -145,7 +148,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-11-26"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "gorilladesk",
@@ -207,7 +210,7 @@
    "Basic routing capped at 25 stops",
    "SMS is an extra $5/mo plus credit packs"
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "skimmer",
@@ -1340,7 +1343,7 @@
    "No published prices; quote through a demo",
    "No free trial (demo only)"
   ],
-  "last_verified": "2026-11-21"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "pestpac",
@@ -1349,52 +1352,59 @@
   "trades": [
    "pest"
   ],
-  "free_trial": "unknown (not listed; pricing page directs you to a consultant)",
-  "contract": "unknown (not published)",
+  "free_trial": "unknown (not listed; pricing page directs you to a PestPac consultant)",
+  "contract": "Contract terms referenced (users or add-ons added mid-year are charged through the contract anniversary; usage allowances reset each contract year); length and cancellation terms not published",
   "plans": [
    {
-    "name": "Small Business",
-    "users": "unknown",
-    "monthly_no_commit": "Quote only (price not published)",
+    "name": "Essential",
+    "users": "5-user minimum",
+    "monthly_no_commit": "Quote only (priced per user, per year)",
     "annual": "Not published"
    },
    {
-    "name": "Professional",
-    "users": "unknown",
-    "monthly_no_commit": "Quote only (price not published)",
+    "name": "Pro",
+    "users": "5-user minimum",
+    "monthly_no_commit": "Quote only (priced per user, per year)",
     "annual": "Not published"
    },
    {
-    "name": "Enterprise",
-    "users": "unknown (multi-branch)",
-    "monthly_no_commit": "Quote only (price not published)",
+    "name": "Premium",
+    "users": "5-user minimum",
+    "monthly_no_commit": "Quote only (priced per user, per year)",
+    "annual": "Not published"
+   },
+   {
+    "name": "Platinum / Platinum+",
+    "users": "5-user minimum (multi-brand)",
+    "monthly_no_commit": "Quote only (priced per user, per year)",
     "annual": "Not published"
    }
   ],
-  "extra_user": "Modular packages built with a consultant; RouteOp pricing is based on team size and features (routing page FAQ); per-user rates not published",
-  "card_fee": "unknown (Payments and In-Field Payment modules listed; rates not published)",
-  "routing": "Basic Scheduling and Routing on Small Business; Smart Scheduling and Route Optimization on Professional and Enterprise; RouteOp (route optimization, Best Fit, Visual Route Manager) quoted separately by team size",
-  "quickbooks": "unknown (Basic Accounting / Advanced Accounting with General Ledger Export listed; QuickBooks not named on the pricing page)",
-  "chemical_tracking": "Inventory Management module lists chemical tracking and material usage; package not specified",
-  "online_booking": "unknown (eCommerce listed on Professional and Enterprise)",
+  "extra_user": "Every package is priced per user, per year, with a five-user minimum (pricing page FAQ); per-user rates not published. Text credits and API calls are sold as prepaid yearly usage tiers",
+  "card_fee": "unknown (Payment Processing for card and ACH listed in Pro and up; rates not published)",
+  "routing": "Advanced Routing included in Pro and up and available for Essential; RouteOp (route optimization, Best Fit, Visual Route Manager) priced by team size and features (routing page FAQ)",
+  "quickbooks": "unknown (the pricing page lists accounting in the core platform; QuickBooks is not named)",
+  "chemical_tracking": "Yes - chemical inventory and EPA registration numbers per chemical; state reports built in (California Material Reports, Cal-Ag, Arizona TARF); bait-station barcode scanning in the mobile app; package not specified",
+  "online_booking": "unknown (not listed on the current pricing page)",
   "rating": "unknown",
-  "sms": "Customer notifications and communications listed (Professional and up); texting prices not published",
+  "sms": "Communication Center in Pro and up; text credits sold as prepaid yearly usage tiers; prices not published",
   "sources": [
    "https://www.pestpac.com/pricing",
-   "https://www.pestpac.com/features/pest-control-routing-software"
+   "https://www.pestpac.com/features/pest-control-routing-software",
+   "https://www.pestpac.com/features/chemical-tracking-software"
   ],
   "best_for": "Multi-tech pest companies (termite, IPM, multi-unit, multi-branch) that want automated monthly route planning and will buy through a consultant",
-  "starting_price": "Not published (quote only; modular packages via a consultant)",
+  "starting_price": "Not published (quote only; priced per user per year, 5-user minimum)",
   "pros": [
-   "Route Optimization on Professional and Enterprise packages",
+   "Chemical tracking with EPA registration numbers and built-in state reports (e.g. California, Arizona)",
    "RouteOp respects technician skills, work hours and customer time windows",
-   "Termite inspection, IPM and multi-unit support listed"
+   "Termite inspection and commercial/multi-unit management listed"
   ],
   "cons": [
    "No published prices; quote through a consultant",
-   "Small Business package lists only basic scheduling and routing"
+   "Five-user minimum on every package, so not built for solo operators"
   ],
-  "last_verified": "2026-11-21"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "plowdesk",
