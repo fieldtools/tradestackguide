@@ -82,7 +82,7 @@
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
   "last_verified": "2026-12-02",
-  "add_ons": "Marketing Suite $99/mo, Receptionist (AI) $29/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
+  "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
   "slug": "housecall-pro",
@@ -310,7 +310,7 @@
   "extra_user": "1 admin user; unlimited sub-users on Scaling and Pro",
   "card_fee": "unknown (PayPal deposits listed on Pro)",
   "routing": "CrewCal scheduling intelligence and customer self-scheduling (Pro); schedules into a connected CRM calendar (Scaling and Pro)",
-  "quickbooks": "unknown (not on pricing page; connects to CRMs such as Jobber and Housecall Pro)",
+  "quickbooks": "unknown (not on pricing page; connects to CRMs such as Jobber, Housecall Pro and The Customer Factor)",
   "chemical_tracking": "Not listed (quoting/sales tool)",
   "online_booking": "Instant quoting on your website (Scaling and Pro); customer self-scheduling (Pro)",
   "rating": "unknown",
@@ -322,7 +322,7 @@
   "starting_price": "Free (Startup); paid plans $179/mo (Scaling) and $229/mo (Pro)",
   "pros": [
    "Quoting calculator, service tiers and auto-upsell on every plan, including free Startup",
-   "Connects to Jobber, Housecall Pro, ServiceMonster, Markate and Google Calendar (Scaling and Pro)",
+   "Connects to Jobber, The Customer Factor, Housecall Pro, ServiceMonster, Markate and Google Calendar (Scaling and Pro)",
    "Cancel anytime; $50/mo seasonal pause for up to 4 months a year"
   ],
   "cons": [
@@ -330,7 +330,27 @@
    "Setup fee amount not published",
    "Text follow-up, Zapier and CrewCal only on Pro ($229/mo)"
   ],
-  "last_verified": "2026-12-02"
+  "last_verified": "2026-12-02",
+  "who_html": "<p>ResponsiBid is a quoting and sales tool, not a full field service platform. Its pricing page says it's designed to work alongside \"your CRM of choice\", which handles the scheduling, invoicing, payments and accounting. It works for in-person, phone and online quoting, so you don't need to sell online to use it.</p><p>It fits window cleaning, pressure washing and other exterior cleaning businesses that price by job details (building size, panes, add-ons) and want customers to get a price on the website without a call. If you only need to send a few quotes a week, the quote tools inside your CRM may be enough; see the <a href='/tools/jobber/'>Jobber</a> and <a href='/tools/housecall-pro/'>Housecall Pro</a> pages.</p><p>Seasonal businesses should note the pause option: on a monthly plan you can pay a reduced $50/mo for up to four months per calendar year while shut down. During the pause you can leave ResponsiBid on your website, but you can't edit bids; any automations you set up keep running.</p>",
+  "compare_html": "<h3>Yearly cost, with and without the seasonal pause</h3><div class='tw' tabindex='0' role='region' aria-label='ResponsiBid yearly cost'><table><tr><th>Plan</th><th>12 months active</th><th>8 months active + 4 paused at $50</th><th>Saved by pausing</th></tr><tr><td>Startup</td><td>$0</td><td>$0</td><td>n/a</td></tr><tr><td>Scaling ($179/mo)</td><td>$2,148</td><td>$1,432 + $200 = $1,632</td><td>$516</td></tr><tr><td>Pro ($229/mo)</td><td>$2,748</td><td>$1,832 + $200 = $2,032</td><td>$716</td></tr></table></div><p class='note'>From <a href='https://www.responsibid.com/pricing' rel='nofollow'>responsibid.com/pricing</a>, checked Dec 2, 2026. Add the one-time setup fee (amount not published; ResponsiBid says it covers personalized setup of your account) and your CRM's own price.</p><h3>Total stack cost: ResponsiBid plus a CRM</h3><p>Because ResponsiBid needs a CRM for scheduling and invoicing, compare the pair, not ResponsiBid alone. Example for a solo operator, billed annually where the CRM offers it:</p><ul><li><strong>ResponsiBid Scaling + Jobber Core:</strong> $179 + $29 = $208/mo, or $2,496 a year. Note that Jobber Core doesn't include route optimization (that starts on Connect, $99/mo billed annually).</li><li><strong>ResponsiBid Scaling + Housecall Pro Basic:</strong> $179 + $59 = $238/mo, or $2,856 a year.</li><li><strong>ResponsiBid Startup (free) + either CRM:</strong> just the CRM price, but Startup doesn't connect to a CRM or put instant quoting on your site; those start on Scaling.</li></ul><p>Jobber and Housecall Pro prices checked on their pricing pages Dec 2, 2026. For tools that bundle quoting with scheduling, see <a href='/best/window-cleaning-software/'>window cleaning software</a> and <a href='/best/pressure-washing-software/'>pressure washing software</a>.</p>",
+  "faq": [
+   [
+    "How much does ResponsiBid cost?",
+    "Startup is free, Scaling is $179/mo and Pro is $229/mo, plus a one-time setup fee whose amount isn't published (pricing page, checked Dec 2, 2026)."
+   ],
+   [
+    "Does ResponsiBid replace my CRM?",
+    "No. ResponsiBid says it's a sales tool built to work with your CRM, which handles scheduling, invoicing, payments and accounting. CRM connections (Scaling and Pro) include Jobber, Housecall Pro, The Customer Factor, ServiceMonster, Markate and Google Calendar."
+   ],
+   [
+    "Can I pause ResponsiBid in the off-season?",
+    "Yes, on a monthly plan: $50/mo for up to four months per calendar year. Bid editing is off while paused, but automations keep running."
+   ],
+   [
+    "Is there a contract?",
+    "ResponsiBid says you can cancel anytime with no long-term contract."
+   ]
+  ]
  },
  {
   "slug": "workiz",
@@ -633,7 +653,27 @@
    "One-time onboarding fee, amount not published",
    "Real-time job costing and material tracking need Professional ($648/mo)"
   ],
-  "last_verified": "2026-11-29"
+  "last_verified": "2026-12-02",
+  "who_html": "<p>LMN by Granum is landscaping software built around budgeting and estimating. Granum describes Starter as \"for companies with less than 10 employees\" and Professional as \"for companies with 10+ employees\"; Enterprise starts at 100 users and adds multi-location management. Its estimating starts from an overhead-recovery budget, so it suits owners who want every estimate to carry their real overhead and labor costs, rather than a flat price per visit.</p><p>It's less of a fit if you run a one- or two-person mowing route: the cheapest plan is $297/mo and comes with six licenses, and the pricing page has a one-time onboarding fee on top. For a small route, see <a href='/best/lawn-mowing-business-software/'>lawn mowing business software</a> for tools from free to about $50/mo.</p><p><strong>What people search for about LMN:</strong> beyond pricing, \"LMN Pay\" and \"LMN estimating\". LMN Pay is the built-in payment processing: customers pay by credit card, ACH or debit through the customer portal, on every plan. Processing rates aren't published. Estimating includes customizable price lists, material and labor calculators and automated proposals and job plans on every plan. The LMN Crew app also lists mobile estimating, currently for standard estimates only.</p>",
+  "compare_html": "<h3>What a license costs on each plan</h3><p>LMN prices by plan, and each plan includes a set number of licenses. Dividing the published price by the included licenses shows how the cost per person drops on Professional, if you can fill the seats:</p><div class='tw' tabindex='0' role='region' aria-label='LMN cost per license'><table><tr><th>Plan</th><th>Price (billed monthly)</th><th>Licenses included</th><th>Per included license</th><th>Per year</th></tr><tr><td>Starter</td><td>$297/mo</td><td>6 (1 office/crew lead + 5 crew)</td><td>$49.50/mo</td><td>$3,564 + onboarding fee</td></tr><tr><td>Professional</td><td>$648/mo</td><td>18 (3 office/crew lead + 15 crew)</td><td>$36/mo</td><td>$7,776 + onboarding fee</td></tr><tr><td>Enterprise</td><td>Contact sales</td><td>Starts at 100 users</td><td>n/a</td><td>n/a</td></tr></table></div><p class='note'>Prices from <a href='https://granum.com/lmn/pricing/' rel='nofollow'>granum.com/lmn/pricing</a>, checked Dec 2, 2026. Extra licenses are \"available for a fee\" that isn't published, and the onboarding fee amount isn't published either.</p><p>Professional adds real-time job costing, equipment and material costing, files and photos on documents, Zapier, advanced dashboards and QuickBooks Desktop (Starter connects to QuickBooks Online only).</p><h3>LMN vs other landscaping platforms</h3><div class='tw' tabindex='0' role='region' aria-label='LMN comparison'><table><tr><th></th><th>LMN</th><th><a href='/tools/aspire/'>Aspire</a></th><th><a href='/tools/jobber/'>Jobber</a></th></tr><tr><td>Published price</td><td>Yes: from $297/mo</td><td>No (quote)</td><td>Yes: from $29/mo billed annually</td></tr><tr><td>Users</td><td>Licenses per plan; extras cost more</td><td>Unlimited users, one license fee</td><td>1 user on Core; user packs on higher plans</td></tr><tr><td>Estimating from an overhead budget</td><td>Yes</td><td>Budgets listed</td><td>No</td></tr><tr><td>Trial</td><td>Not stated (demos)</td><td>Not listed (demos)</td><td>14 days on Plus, no card</td></tr></table></div><p class='note'>Aspire and Jobber checked on their own pages on Dec 2, 2026. For every LMN fee in one place, see <a href='/tools/lmn-pricing/'>LMN pricing</a>.</p>",
+  "faq": [
+   [
+    "Is LMN cheaper than Aspire?",
+    "We can't say: Aspire doesn't publish prices. Its plans page says Aspire charges a single license fee, billed monthly, with no limit on users, priced by company size and complexity. LMN publishes $297/mo for Starter and $648/mo for Professional, plus a one-time onboarding fee (both checked Dec 2, 2026). Get an Aspire quote and compare it with the LMN plan that covers your headcount."
+   ],
+   [
+    "What is LMN Pay?",
+    "LMN's built-in payment processing. Customers can pay by credit card, ACH or debit through the LMN customer portal. It's listed on all three plans; processing rates aren't published."
+   ],
+   [
+    "Does LMN have a free trial?",
+    "The pricing page offers demos and doesn't mention a trial."
+   ],
+   [
+    "Does LMN work with QuickBooks?",
+    "Yes. Starter connects to QuickBooks Online; Professional and Enterprise connect to QuickBooks Online and Desktop."
+   ]
+  ]
  },
  {
   "slug": "kickserv",
@@ -1345,7 +1385,27 @@
    "No published prices; quote through a demo",
    "No free trial (demo only)"
   ],
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-02",
+  "who_html": "<p>FieldRoutes' pricing page says it's built for pest control and lawn care companies \"at all stages of growth\", from \"a small pest control company just starting\" to \"a large enterprise\". In practice, the buying process points to established route businesses: there's no free trial (FieldRoutes says that's because each setup is customized), so you see it in a sales demo and get a quote.</p><p>The pest-specific features are the reason to look at it. Its pages list Sentricon support, WDO inspection tracking (NPMA-33), California Branch 3 WDO reporting, inventory tracking for pesticides and chemicals, and routing that can group stops by technician skill, such as termite inspections. If you're a one-truck general pest operator who wants to sign up tonight and see a price first, a tool with published prices and a trial (see below) is an easier start.</p><p><strong>One thing to know before the demo:</strong> on the pricing page we checked on Dec 2, 2026, the Growth package (\"Ideal for Small Businesses\") and the Corporate package (\"Perfect for Scaling\") list the same ten features: mobile sales, commercial trend reporting, Premium API, route optimization, the tech mobile app, automated communication and reminders, lead management, a customer payment portal, real-time reporting and Sentricon. The page doesn't say what Corporate adds, so ask.</p>",
+  "compare_html": "<p>Three common pest control picks bill in three different ways. That matters more than the headline price, because it decides what happens to your bill as you grow.</p><div class='tw' tabindex='0' role='region' aria-label='Pricing basis comparison'><table><tr><th></th><th>FieldRoutes</th><th>PestPac</th><th><a href='/tools/gorilladesk/'>GorillaDesk</a></th></tr><tr><td>What you pay for</td><td>Number of active customers</td><td>Users, per year (5-user minimum)</td><td>Routes (users are free)</td></tr><tr><td>Published price</td><td>No (quote)</td><td>No (quote)</td><td>Yes: $49, $99 or $149/mo for 1 route</td></tr><tr><td>Free trial</td><td>No (demo)</td><td>Not listed (consultant)</td><td>14 days, no card</td></tr><tr><td>Bill grows when</td><td>You add customers</td><td>You add office or field users</td><td>You add routes</td></tr></table></div><p class='note'>Checked on each vendor's pricing page on Dec 2, 2026: <a href='https://www.fieldroutes.com/company/pricing' rel='nofollow'>FieldRoutes</a>, <a href='https://www.pestpac.com/pricing' rel='nofollow'>PestPac</a>, <a href='https://gorilladesk.com/pricing/' rel='nofollow'>GorillaDesk</a>.</p><h3>A cost you can check against a FieldRoutes quote</h3><p>Because GorillaDesk publishes per-route prices, you can price it yourself and hold a FieldRoutes quote up against it. For a two-route pest company on GorillaDesk Pro (Drive Matrix routing): $99 for the first route + $50 for the second = <strong>$149/mo, or $1,788 a year</strong> billed monthly. On Growth (adds drive time on schedules and Best Available Time): $149 + $100 = <strong>$249/mo, or $2,988 a year</strong>. Texting is extra on GorillaDesk ($5/mo plus prepaid credits, e.g. $50 for 1,000 texts).</p><h3>Questions to ask in the FieldRoutes demo</h3><ul><li>What's the price per active customer, and what counts as \"active\" (for example, a quarterly customer between visits)?</li><li>Is there a setup or onboarding fee, and how long is the contract?</li><li>What does Corporate include that Growth doesn't? The pricing page lists the same features for both.</li><li>What are the card and ACH rates for FieldRoutes Payments? They aren't published.</li><li>Are Marketing Pro (the page calls it \"ServiceTitan Marketing Pro\") and Fleet Pro included or extra?</li></ul><p>For the full side-by-side, see <a href='/compare/gorilladesk-vs-fieldroutes/'>GorillaDesk vs FieldRoutes</a> and <a href='/best/pest-control-routing-software/'>pest control routing software</a>.</p>",
+  "faq": [
+   [
+    "How much does FieldRoutes cost?",
+    "FieldRoutes doesn't publish prices. Its pricing page says the monthly subscription is based on your number of active customers, and you get a quote after a demo (checked Dec 2, 2026)."
+   ],
+   [
+    "Does FieldRoutes have a free trial?",
+    "No. Its pricing page FAQ says it doesn't offer a free trial because each setup is customized; it offers a free demo instead."
+   ],
+   [
+    "What's the difference between FieldRoutes Growth and Corporate?",
+    "The pricing page labels Growth \"Ideal for Small Businesses\" and Corporate \"Perfect for Scaling\", but lists the same ten features under both (checked Dec 2, 2026). Ask in the demo what Corporate adds."
+   ],
+   [
+    "Is FieldRoutes only for pest control?",
+    "No. It's sold to pest control and lawn care companies, but most of its listed specialty features (Sentricon, WDO/NPMA-33 tracking, pesticide inventory) are pest-specific."
+   ]
+  ]
  },
  {
   "slug": "pestpac",
@@ -1406,7 +1466,27 @@
    "No published prices; quote through a consultant",
    "Five-user minimum on every package, so not built for solo operators"
   ],
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-02",
+  "who_html": "<p>PestPac (from WorkWave) sells four packages and labels who each is for: <strong>Essential</strong> for \"Emerging Operators\", <strong>Pro</strong> for \"Multi-Route Operators\", <strong>Premium</strong> for \"Growth &amp; Multi-Branch\" companies, and <strong>Platinum / Platinum+</strong> for \"industry leaders\", with some custom options and multi-brand support. PestPac's own summary: Essential is built to run your business, Pro to optimize it, Premium to transform it, and Platinum to scale with control.</p><p>Every package has a <strong>five-user minimum</strong> and is priced per user, per year. That makes PestPac a poor fit for a solo operator or a two-person shop, which would pay for users it doesn't have. It fits pest companies with several technicians plus office staff, especially those doing termite inspections, commercial and multi-unit accounts, or state chemical reporting: the core platform includes termite inspection, and the chemical tracking pages list EPA registration numbers per product and built-in reports for California and Arizona.</p>",
+  "compare_html": "<h3>What the five-user minimum means for your bill</h3><p>PestPac doesn't publish a per-user rate, but its pricing rules let you work out how many users you'll be billed for before you talk to a consultant:</p><div class='tw' tabindex='0' role='region' aria-label='PestPac billed users'><table><tr><th>Your team (techs + office users)</th><th>Users billed</th><th>What to watch</th></tr><tr><td>2</td><td>5</td><td>You pay for 3 empty seats</td></tr><tr><td>4</td><td>5</td><td>1 empty seat; a 5th hire costs nothing extra</td></tr><tr><td>8</td><td>8</td><td>Adding a user mid-year is charged only through your contract anniversary</td></tr></table></div><p>Two more rules from the <a href='https://www.pestpac.com/pricing' rel='nofollow'>pricing page FAQ</a> (checked Dec 2, 2026): if you'd add two or more add-ons to a package, PestPac says the next package up \"usually costs less and includes more\"; and text credits and API calls are sold as prepaid yearly usage tiers whose allowance resets each contract year. Reductions and cancellations go through a contract changes team, so ask about contract length up front.</p><h3>PestPac vs tools that publish prices</h3><div class='tw' tabindex='0' role='region' aria-label='PestPac comparison'><table><tr><th></th><th>PestPac</th><th><a href='/tools/fieldroutes/'>FieldRoutes</a></th><th><a href='/tools/gorilladesk/'>GorillaDesk</a></th></tr><tr><td>Priced by</td><td>User, per year</td><td>Active customers</td><td>Route (unlimited users)</td></tr><tr><td>Published price</td><td>No</td><td>No</td><td>$49–$149/mo for 1 route</td></tr><tr><td>Minimum</td><td>5 users</td><td>Not published</td><td>1 route</td></tr><tr><td>Trial</td><td>Not listed</td><td>No (demo)</td><td>14 days</td></tr></table></div><p>If you're under five people, GorillaDesk's published plans let you price it today: one route on Pro is $99/mo ($1,188 a year billed monthly). See <a href='/best/pest-control-software/'>best pest control software</a> and <a href='/best/pest-control-software-cost/'>pest control software cost</a> for more.</p>",
+  "faq": [
+   [
+    "How much does PestPac cost?",
+    "PestPac doesn't publish prices. Its pricing page says every package is priced per user, per year, with a five-user minimum, and the price depends on the package, your number of users and any add-ons or usage tiers (checked Dec 2, 2026)."
+   ],
+   [
+    "What are PestPac's packages?",
+    "Essential, Pro, Premium and Platinum (including Platinum+). Each step up includes more features."
+   ],
+   [
+    "Is PestPac good for a solo pest control operator?",
+    "It isn't built for one: every package bills at least five users, so a one- or two-person company pays for seats it doesn't use. Tools priced per route or per user with no minimum are cheaper to start."
+   ],
+   [
+    "Can I add users to PestPac mid-contract?",
+    "Yes. PestPac says users, add-ons or a higher usage tier can be added any time, and anything added partway through the year is charged only through your contract anniversary."
+   ]
+  ]
  },
  {
   "slug": "plowdesk",
