@@ -16,7 +16,7 @@
    "pressure",
    "cleaning"
   ],
-  "free_trial": "14 days on Grow plan, no credit card",
+  "free_trial": "14 days on Plus plan (all features except paid add-ons), no credit card",
   "contract": "Monthly no-commitment, monthly with 1-year commitment, or annual prepaid (non-refundable)",
   "plans": [
    {
@@ -66,12 +66,14 @@
    "https://www.getjobber.com/industries/lawn-care-software/",
    "https://www.getjobber.com/features/route-optimization/",
    "https://www.getjobber.com/industries/pest-control-software/",
-   "https://help.getjobber.com/en/articles/chemical-tracking/"
+   "https://help.getjobber.com/en/articles/chemical-tracking/",
+   "https://help.getjobber.com/en/articles/schedule-overview-new-schedule/",
+   "https://help.getjobber.com/en/articles/deposits-on-quotes/"
   ],
   "best_for": "Mixed recurring and one-off jobs across any trade",
   "starting_price": "$29/mo billed annually (Core, 1 user); $49/mo monthly",
   "pros": [
-   "14-day trial on Grow, no credit card",
+   "14-day trial on Plus, no credit card",
    "Monthly no-commitment option",
    "QuickBooks Online and Xero sync (Connect and up)"
   ],
@@ -79,7 +81,7 @@
    "Extra users $29/mo each",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-02",
   "add_ons": "Marketing Suite $99/mo, Receptionist (AI) $29/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -148,7 +150,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-02"
  },
  {
   "slug": "gorilladesk",
@@ -328,7 +330,7 @@
    "Setup fee amount not published",
    "Text follow-up, Zapier and CrewCal only on Pro ($229/mo)"
   ],
-  "last_verified": "2026-11-26"
+  "last_verified": "2026-12-02"
  },
  {
   "slug": "workiz",
@@ -376,14 +378,14 @@
   "pros": [
    "7-day free trial, no credit card required",
    "QuickBooks Online sync, online booking and estimate deposits on all plans",
-   "Integrated phone system listed on all plans"
+   "Genius Phone (integrated phone system) available on all plans, marked \"sold separately\""
   ],
   "cons": [
    "No prices published; you must request pricing",
    "Good/Better/Best sales proposals and service plans only on Ultimate",
    "Zapier and open API only on Ultimate"
   ],
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-02"
  },
  {
   "slug": "quoteiq",
