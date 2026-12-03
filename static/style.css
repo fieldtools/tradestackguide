@@ -72,3 +72,10 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:.88rem;color:v
 @media(min-width:700px){.hero .banner{margin:-16px -12px 22px;min-height:300px}.banner-txt{padding:36px 32px;max-width:760px}}
 .listing .lc-img{float:right;margin:0 0 1rem 1.25rem;max-width:240px}.listing .lc-img img{width:100%;height:auto;border-radius:8px;display:block}.listing .lc-img figcaption{font-size:.75rem;color:#666}
 @media (max-width:640px){.listing .lc-img{float:none;margin:0 0 1rem;max-width:100%}}
+/* newsletter signup box */
+.sub{background:var(--soft);border:1px solid var(--brand);border-left:6px solid var(--brand);border-radius:var(--r);padding:18px 20px;margin:32px 0}
+.sub h2{margin:0 0 .3em;font-size:1.25rem}.sub p{margin:0 0 12px;max-width:60ch}
+.sub .row{display:flex;gap:8px;flex-wrap:wrap}.sub .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sub input[type=email]{flex:1 1 240px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.sub button{min-height:44px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer}.sub button:hover{background:var(--accent-d)}
+@media print{.sub{display:none}}
