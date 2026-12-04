@@ -224,5 +224,11 @@
     "url": "https://www.lawnager.com/",
     "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
     "status": "plain"
+  },
+  "jobtable": {
+    "url": "https://jobtable.com/",
+    "program": "Jobtable affiliate program - 20% recurring for as long as the referred customer stays subscribed, no cap; reviewed within 48 hours; payout method not stated",
+    "status": "applied",
+    "note": "Source https://jobtable.com/affiliate-program/ . Applied Nov 30, 2026 via https://jobtable.com/affiliate-program-application/ . Contractor quoting/jobs/invoicing/timesheets; no tool page yet (BACKLOG #160)."
   }
 }
