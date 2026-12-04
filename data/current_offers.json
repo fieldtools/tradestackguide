@@ -1,5 +1,5 @@
 {
-  "_note": "Dated promo notes rendered by build.py. An offer is omitted on or after remove_on (plan: take these down Dec 1, 2026). Every figure must come from source_url. Jobber prints an end date; Housecall Pro's pricing page did not print one as of last_verified.",
+  "_note": "Dated promo notes rendered by build.py. An offer is omitted on or after remove_on (Workiz: take down Dec 25, 2026, the day after the printed Dec 24 end date). Housecall Pro's pricing page did not print an end date as of last_verified, so that offer has no remove_on and stays until we take it down after a re-check. Every figure must come from source_url. Expired offers are kept here for history and are not rendered.",
   "offers": [
     {
       "id": "jobber-2026-11",
@@ -28,6 +28,34 @@
       "ends_on_printed": false,
       "remove_on": "2026-12-01",
       "last_verified": "2026-11-23"
+    },
+    {
+      "id": "housecall-pro-2026-12",
+      "tool_slugs": [
+        "housecall-pro"
+      ],
+      "headline": "Current offer (verified Dec 4, 2026; check vendor for terms)",
+      "body_html": "<p><strong>Current offer (verified Dec 4, 2026; check vendor for terms).</strong> Housecall Pro&rsquo;s pricing page (checked Dec 4, 2026) shows a banner: &ldquo;Last chance: 50% off 3 months + free coaching.&rdquo; The plan cards show promo prices on monthly billing of Basic $39.50/mo (from $79), Essentials $94.50/mo (from $189), and Max $164.50/mo (from $329), each labeled &ldquo;50% off for 3 months.&rdquo; Housecall Pro does not print an end date on that page, so confirm the offer is still available on <a href=\"https://www.housecallpro.com/pricing/\" rel=\"nofollow noopener\">Housecall Pro&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://www.housecallpro.com/pricing/",
+      "source_label": "Housecall Pro pricing page",
+      "ends_on": null,
+      "ends_on_printed": false,
+      "remove_on": null,
+      "last_verified": "2026-12-04"
+    },
+    {
+      "id": "workiz-2026-12",
+      "tool_slugs": [
+        "workiz"
+      ],
+      "headline": "Current offer, ends Dec 24, 2026 (verified Dec 4, 2026; check vendor for terms)",
+      "body_html": "<p><strong>Current offer, ends Dec 24, 2026 (verified Dec 4, 2026; check vendor for terms).</strong> Workiz&rsquo;s pricing page (checked Dec 4, 2026) shows a banner: &ldquo;90% off your first 3 months. Ends Dec 24.&rdquo; The page says the offer is for new accounts only, that your sales rep applies the discount to your Workiz plan, not add-ons, and that you must subscribe by Dec 24, 2026. Workiz&rsquo;s offer terms (linked from that page) say the offer is for new customers who subscribe through a Workiz sales representative between November 22, 2026 and December 24, 2026, 11:59 p.m. PT, that it requires a 12-month subscription, that the 90% off applies only to the plan subscription fee for the first 3 months, and that the full plan price on your Sales Order applies from month 4. Workiz does not publish list prices (plans are &ldquo;Request pricing&rdquo;), so we can&rsquo;t show a dollar amount for the discount. Confirm the current offer on <a href=\"https://www.workiz.com/pricing-plans/\" rel=\"nofollow noopener\">Workiz&rsquo;s pricing page</a> and the <a href=\"https://www.workiz.com/ninety-off-terms/\" rel=\"nofollow noopener\">offer terms</a> before you sign up. We&rsquo;ll remove this note on Dec 25, 2026.</p>",
+      "source_url": "https://www.workiz.com/pricing-plans/",
+      "source_label": "Workiz pricing page",
+      "ends_on": "2026-12-24",
+      "ends_on_printed": true,
+      "remove_on": "2026-12-25",
+      "last_verified": "2026-12-04"
     }
   ]
 }
