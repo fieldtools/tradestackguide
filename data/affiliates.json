@@ -230,5 +230,10 @@
     "program": "Jobtable affiliate program - 20% recurring for as long as the referred customer stays subscribed, no cap; reviewed within 48 hours; payout method not stated",
     "status": "applied",
     "note": "Source https://jobtable.com/affiliate-program/ . Applied Nov 30, 2026 via https://jobtable.com/affiliate-program-application/ . Contractor quoting/jobs/invoicing/timesheets; no tool page yet (BACKLOG #160)."
+  },
+  "briostack": {
+    "url": "https://www.briostack.com/",
+    "program": "No affiliate program confirmed; plain link",
+    "status": "plain"
   }
 }
