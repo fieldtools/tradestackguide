@@ -251,6 +251,25 @@ def build_404():
     html = re.sub(r'<link rel="canonical"[^>]*>', '', html).replace("</head>", '<meta name="robots" content="noindex">' + "</head>", 1)
     (OUT/"404.html").write_text(re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{PREFIX}/', html))
 
+def build_redirects():
+    """Retired pages -> small HTML redirect stubs (GitHub Pages can't send path-level 301s).
+    Each stub has a canonical link to the target, an instant meta refresh, a JS fallback and a visible link.
+    Stubs are written with their own writer, so they never enter `urls` (the sitemap). Source: data/redirects.json,
+    a list of {"from": "best/old-slug", "to": "best/new-slug", "anchor": "optional-id", "label": "short unique name"}."""
+    f = D/"redirects.json"
+    if not f.exists(): return
+    slugs = {p["slug"]: p for p in pages}
+    for r in json.loads(f.read_text()):
+        assert r["to"] in slugs, f"redirect target is not a built page: {r['to']}"
+        assert r["from"] not in slugs, f"redirect source is still a live page: {r['from']}"
+        canon = f"{BASE}/{r['to']}/"; dest = canon + (f"#{r['anchor']}" if r.get("anchor") else "")
+        h1 = e(slugs[r["to"]]["h1"]); label = e(r.get("label") or r["from"].split("/")[-1].replace("-", " "))
+        doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved: {label} | {e(site["name"])}</title>'
+               f'<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="{canon}">'
+               f'<meta http-equiv="refresh" content="0; url={dest}"><script>location.replace({json.dumps(dest)});</script></head>'
+               f'<body><p>This page has moved to <a href="{dest}">{h1}</a>.</p></body></html>\n')
+        out = OUT/r["from"].strip("/")/"index.html"; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc)
+
 # --- 2026-11-10 audit fixes: per-page dates, Open Graph, related blocks, signup, JSON-LD offers ---
 EXCLUDE_SIMILAR = {"truecoach"}  # kept off content pages (not suggested as a similar tool)
 SIGNUP = '<form action="https://buttondown.com/api/emails/embed-subscribe/stackguide" method="post" class="embeddable-buttondown-form sub noprint" aria-labelledby="sub-h"><h2 id="sub-h">Get an email when prices change</h2><p>A short email when the software prices we track change. Unsubscribe anytime.</p><div class="row"><label for="bd-email" class="lbl">Email address</label><input type="email" name="email" id="bd-email" required placeholder="you@example.com" autocomplete="email"><input type="hidden" name="tag" value="tradestackguide"><button type="submit">Email me price changes</button></div></form>'
@@ -577,6 +596,7 @@ def build():
         write(path, layout(path, p["title"], p["description"], f"{pic(PIMG[p['slug']])}<h1>{e(p['h1'])}</h1>{trustbar(vd)}{with_offers_after_intro(render(p['body']), current_offers_html(p.get('tools') or []))}" + ("" if "buttondown" in json.dumps(p) else SIGNUP) + related(p) + (f"<h2>FAQ</h2>{faq}" if faq else ""), sch))
     build_directory()
     build_404()
+    build_redirects()
     shutil.copytree(R/"static/.well-known", OUT/".well-known"); (OUT/".nojekyll").write_text("")
     (OUT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{LASTMOD.get(u) or (max(LASTMOD.values()) if u == '/' and LASTMOD else LC)}</lastmod></url>" for u in urls) + "</urlset>\n")
     (OUT/"CNAME").write_text(urlparse(BASE).netloc + "\n")

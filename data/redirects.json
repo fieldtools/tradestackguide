@@ -1,0 +1,7 @@
+[
+ {"from": "best/pool-cleaning-business-software", "to": "best/pool-service-software", "anchor": "cleaning-business", "label": "pool cleaning business software"},
+ {"from": "best/pool-and-spa-service-software", "to": "best/pool-service-software", "anchor": "pool-and-spa", "label": "pool and spa service software"},
+ {"from": "best/pool-service-estimating-software", "to": "best/pool-service-software", "anchor": "quoting", "label": "pool service estimating software"},
+ {"from": "best/pool-service-invoicing-software", "to": "best/pool-service-software", "anchor": "billing", "label": "pool service invoicing software"},
+ {"from": "best/pool-route-software", "to": "best/pool-service-scheduling-software", "anchor": "route-software", "label": "pool route software"}
+]
