@@ -235,5 +235,10 @@
     "url": "https://www.briostack.com/",
     "program": "No affiliate program confirmed; plain link",
     "status": "plain"
+  },
+  "service-autopilot": {
+    "url": "https://www.serviceautopilot.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-07)",
+    "status": "plain"
   }
 }

@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-07",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -477,7 +477,7 @@
    "AI Website Builder is a $34.99/mo add-on except on Max"
   ],
   "add_ons": "AI Website Builder $34.99/mo on Essentials, Beginner, Pro and Elite (included on Max); extra storage +100 GB $9.99/mo, +500 GB $34.99/mo, +2 TB $99.99/mo",
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-07",
   "recurring_billing": "Recurring jobs, recurring billing (invoice subscriptions), deposits and partial payments, card on file and built-in weather forecasts on every plan; mass invoicing from Beginner; assigning jobs to team members from Pro"
  },
  {
@@ -534,7 +534,8 @@
    "QuickBooks sync only on Enterprise ($49.99/mo annual)",
    "Pricing page lists web, desktop and Android app access (no iOS mentioned); month-to-month prices not published"
   ],
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-07",
+  "recurring_billing": "Recurring invoice templates that generate invoices automatically and batch reprice of recurring invoices (features page; plan not stated)"
  },
  {
   "slug": "service-autopilot",
@@ -595,7 +596,7 @@
    "Startup plan lacks route optimization, job proposals and chemical tracking",
    "QuickBooks sync is call-for-pricing below Elite"
   ],
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-07"
  },
  {
   "slug": "lmn",
@@ -654,7 +655,7 @@
    "One-time onboarding fee, amount not published",
    "Real-time job costing and material tracking need Professional ($648/mo)"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-07",
   "who_html": "<p>LMN by Granum is landscaping software built around budgeting and estimating. Granum describes Starter as \"for companies with less than 10 employees\" and Professional as \"for companies with 10+ employees\"; Enterprise starts at 100 users and adds multi-location management. Its estimating starts from an overhead-recovery budget, so it suits owners who want every estimate to carry their real overhead and labor costs, rather than a flat price per visit.</p><p>It's less of a fit if you run a one- or two-person mowing route: the cheapest plan is $297/mo and comes with six licenses, and the pricing page has a one-time onboarding fee on top. For a small route, see <a href='/best/lawn-mowing-business-software/'>lawn mowing business software</a> for tools from free to about $50/mo.</p><p><strong>What people search for about LMN:</strong> beyond pricing, \"LMN Pay\" and \"LMN estimating\". LMN Pay is the built-in payment processing: customers pay by credit card, ACH or debit through the customer portal, on every plan. Processing rates aren't published. Estimating includes customizable price lists, material and labor calculators and automated proposals and job plans on every plan. The LMN Crew app also lists mobile estimating, currently for standard estimates only.</p>",
   "compare_html": "<h3>What a license costs on each plan</h3><p>LMN prices by plan, and each plan includes a set number of licenses. Dividing the published price by the included licenses shows how the cost per person drops on Professional, if you can fill the seats:</p><div class='tw' tabindex='0' role='region' aria-label='LMN cost per license'><table><tr><th>Plan</th><th>Price (billed monthly)</th><th>Licenses included</th><th>Per included license</th><th>Per year</th></tr><tr><td>Starter</td><td>$297/mo</td><td>6 (1 office/crew lead + 5 crew)</td><td>$49.50/mo</td><td>$3,564 + onboarding fee</td></tr><tr><td>Professional</td><td>$648/mo</td><td>18 (3 office/crew lead + 15 crew)</td><td>$36/mo</td><td>$7,776 + onboarding fee</td></tr><tr><td>Enterprise</td><td>Contact sales</td><td>Starts at 100 users</td><td>n/a</td><td>n/a</td></tr></table></div><p class='note'>Prices from <a href='https://granum.com/lmn/pricing/' rel='nofollow'>granum.com/lmn/pricing</a>, checked Dec 2, 2026. Extra licenses are \"available for a fee\" that isn't published, and the onboarding fee amount isn't published either.</p><p>Professional adds real-time job costing, equipment and material costing, files and photos on documents, Zapier, advanced dashboards and QuickBooks Desktop (Starter connects to QuickBooks Online only).</p><h3>LMN vs other landscaping platforms</h3><div class='tw' tabindex='0' role='region' aria-label='LMN comparison'><table><tr><th></th><th>LMN</th><th><a href='/tools/aspire/'>Aspire</a></th><th><a href='/tools/jobber/'>Jobber</a></th></tr><tr><td>Published price</td><td>Yes: from $297/mo</td><td>No (quote)</td><td>Yes: from $29/mo billed annually</td></tr><tr><td>Users</td><td>Licenses per plan; extras cost more</td><td>Unlimited users, one license fee</td><td>1 user on Core; user packs on higher plans</td></tr><tr><td>Estimating from an overhead budget</td><td>Yes</td><td>Budgets listed</td><td>No</td></tr><tr><td>Trial</td><td>Not stated (demos)</td><td>Not listed (demos)</td><td>14 days on Plus, no card</td></tr></table></div><p class='note'>Aspire and Jobber checked on their own pages on Dec 2, 2026. For every LMN fee in one place, see <a href='/tools/lmn-pricing/'>LMN pricing</a>.</p>",
   "faq": [
@@ -927,8 +928,9 @@
    "Solo capped at 25 customers",
    "QuickBooks Sync is an add-on below Plus (price not published)"
   ],
-  "last_verified": "2026-11-30",
-  "add_ons": "Text messaging: included on Plus; $25/mo add-on on other plans (first 1,000 texts/mo included, then $0.03 per text)"
+  "last_verified": "2026-12-07",
+  "add_ons": "Text messaging: included on Plus; $25/mo add-on on other plans (first 1,000 texts/mo included, then $0.03 per text)",
+  "recurring_billing": "Level billing and service contracts on every plan including Solo; auto-charge cards on file on Plus"
  },
  {
   "slug": "pool-brain",
@@ -1952,7 +1954,7 @@
    "Optimized routing and QuickBooks sync start on Pro ($49/mo)",
    "No self-serve customer import yet; ACH payments not available"
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-07"
  },
  {
   "slug": "lawnager",
@@ -2008,6 +2010,6 @@
    "Payment processing rates are not published",
    "Chemical tracking is not listed on the pricing page"
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-07"
  }
 ]
