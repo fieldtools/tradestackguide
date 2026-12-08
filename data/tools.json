@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-08",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -151,7 +151,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-06"
+  "last_verified": "2026-12-08"
  },
  {
   "slug": "gorilladesk",
@@ -534,7 +534,7 @@
    "QuickBooks sync only on Enterprise ($49.99/mo annual)",
    "Pricing page lists web, desktop and Android app access (no iOS mentioned); month-to-month prices not published"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-08",
   "recurring_billing": "Recurring invoice templates that generate invoices automatically and batch reprice of recurring invoices (features page; plan not stated)"
  },
  {
@@ -596,7 +596,7 @@
    "Startup plan lacks route optimization, job proposals and chemical tracking",
    "QuickBooks sync is call-for-pricing below Elite"
   ],
-  "last_verified": "2026-12-07"
+  "last_verified": "2026-12-08"
  },
  {
   "slug": "lmn",
@@ -1517,7 +1517,7 @@
   "routing": "Storm route templates, chosen stop order, optional route optimization, shared routes for multiple drivers",
   "quickbooks": "No sync: customer import from a QuickBooks Online Excel export and manual CSV invoice export to QuickBooks Online (no payment sync, no QuickBooks Desktop)",
   "chemical_tracking": "Material charges on quotes and invoices (salt/ice melt usage tracking not described)",
-  "online_booking": "unknown (customer portal being tested this season, per FAQ)",
+  "online_booking": "unknown (pricing section lists a customer portal on Contractor; FAQ reviewed 2026-10-31 says it is still being tested this season)",
   "rating": "unknown",
   "sources": [
    "https://www.plowdesk.com/#pricing",
@@ -1535,7 +1535,7 @@
    "QuickBooks Online is a manual CSV export, not a sync",
    "Unlimited routes on Contractor apply to residential service only"
   ],
-  "last_verified": "2026-11-19",
+  "last_verified": "2026-12-08",
   "image": "crew"
  },
  {
@@ -1612,7 +1612,7 @@
    "Site 26 moves you from $95 to $245/mo (monthly)",
    "Weather reporting is an add-on with no published price"
   ],
-  "last_verified": "2026-11-19",
+  "last_verified": "2026-12-08",
   "image": "crew"
  },
  {
