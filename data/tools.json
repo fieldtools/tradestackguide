@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-08",
+  "last_verified": "2026-12-10",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -151,7 +151,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-08"
+  "last_verified": "2026-12-10"
  },
  {
   "slug": "gorilladesk",
@@ -213,7 +213,7 @@
    "Basic routing capped at 25 stops",
    "SMS is an extra $5/mo plus credit packs"
   ],
-  "last_verified": "2026-12-09"
+  "last_verified": "2026-12-10"
  },
  {
   "slug": "skimmer",
@@ -477,7 +477,7 @@
    "AI Website Builder is a $34.99/mo add-on except on Max"
   ],
   "add_ons": "AI Website Builder $34.99/mo on Essentials, Beginner, Pro and Elite (included on Max); extra storage +100 GB $9.99/mo, +500 GB $34.99/mo, +2 TB $99.99/mo",
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-10",
   "recurring_billing": "Recurring jobs, recurring billing (invoice subscriptions), deposits and partial payments, card on file and built-in weather forecasts on every plan; mass invoicing from Beginner; assigning jobs to team members from Pro"
  },
  {
@@ -1388,7 +1388,7 @@
    "No published prices; quote through a demo",
    "No free trial (demo only)"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-10",
   "who_html": "<p>FieldRoutes' pricing page says it's built for pest control and lawn care companies \"at all stages of growth\", from \"a small pest control company just starting\" to \"a large enterprise\". In practice, the buying process points to established route businesses: there's no free trial (FieldRoutes says that's because each setup is customized), so you see it in a sales demo and get a quote.</p><p>The pest-specific features are the reason to look at it. Its pages list Sentricon support, WDO inspection tracking (NPMA-33), California Branch 3 WDO reporting, inventory tracking for pesticides and chemicals, and routing that can group stops by technician skill, such as termite inspections. If you're a one-truck general pest operator who wants to sign up tonight and see a price first, a tool with published prices and a trial (see below) is an easier start.</p><p><strong>One thing to know before the demo:</strong> on the pricing page we checked on Dec 2, 2026, the Growth package (\"Ideal for Small Businesses\") and the Corporate package (\"Perfect for Scaling\") list the same ten features: mobile sales, commercial trend reporting, Premium API, route optimization, the tech mobile app, automated communication and reminders, lead management, a customer payment portal, real-time reporting and Sentricon. The page doesn't say what Corporate adds, so ask.</p>",
   "compare_html": "<p>Three common pest control picks bill in three different ways. That matters more than the headline price, because it decides what happens to your bill as you grow.</p><div class='tw' tabindex='0' role='region' aria-label='Pricing basis comparison'><table><tr><th></th><th>FieldRoutes</th><th>PestPac</th><th><a href='/tools/gorilladesk/'>GorillaDesk</a></th></tr><tr><td>What you pay for</td><td>Number of active customers</td><td>Users, per year (5-user minimum)</td><td>Routes (users are free)</td></tr><tr><td>Published price</td><td>No (quote)</td><td>No (quote)</td><td>Yes: $49, $99 or $149/mo for 1 route</td></tr><tr><td>Free trial</td><td>No (demo)</td><td>Not listed (consultant)</td><td>14 days, no card</td></tr><tr><td>Bill grows when</td><td>You add customers</td><td>You add office or field users</td><td>You add routes</td></tr></table></div><p class='note'>Checked on each vendor's pricing page on Dec 2, 2026: <a href='https://www.fieldroutes.com/company/pricing' rel='nofollow'>FieldRoutes</a>, <a href='https://www.pestpac.com/pricing' rel='nofollow'>PestPac</a>, <a href='https://gorilladesk.com/pricing/' rel='nofollow'>GorillaDesk</a>.</p><h3>A cost you can check against a FieldRoutes quote</h3><p>Because GorillaDesk publishes per-route prices, you can price it yourself and hold a FieldRoutes quote up against it. For a two-route pest company on GorillaDesk Pro (Drive Matrix routing): $99 for the first route + $50 for the second = <strong>$149/mo, or $1,788 a year</strong> billed monthly. On Growth (adds drive time on schedules and Best Available Time): $149 + $100 = <strong>$249/mo, or $2,988 a year</strong>. Texting is extra on GorillaDesk ($5/mo plus prepaid credits, e.g. $50 for 1,000 texts).</p><h3>Questions to ask in the FieldRoutes demo</h3><ul><li>What's the price per active customer, and what counts as \"active\" (for example, a quarterly customer between visits)?</li><li>Is there a setup or onboarding fee, and how long is the contract?</li><li>What does Corporate include that Growth doesn't? The pricing page lists the same features for both.</li><li>What are the card and ACH rates for FieldRoutes Payments? They aren't published.</li><li>Are Marketing Pro (the page calls it \"ServiceTitan Marketing Pro\") and Fleet Pro included or extra?</li></ul><p>For the full side-by-side, see <a href='/compare/gorilladesk-vs-fieldroutes/'>GorillaDesk vs FieldRoutes</a> and <a href='/best/pest-control-routing-software/'>pest control routing software</a>.</p>",
   "faq": [
@@ -1469,7 +1469,7 @@
    "No published prices; quote through a consultant",
    "Five-user minimum on every package, so not built for solo operators"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-10",
   "who_html": "<p>PestPac (from WorkWave) sells four packages and labels who each is for: <strong>Essential</strong> for \"Emerging Operators\", <strong>Pro</strong> for \"Multi-Route Operators\", <strong>Premium</strong> for \"Growth &amp; Multi-Branch\" companies, and <strong>Platinum / Platinum+</strong> for \"industry leaders\", with some custom options and multi-brand support. PestPac's own summary: Essential is built to run your business, Pro to optimize it, Premium to transform it, and Platinum to scale with control.</p><p>Every package has a <strong>five-user minimum</strong> and is priced per user, per year. That makes PestPac a poor fit for a solo operator or a two-person shop, which would pay for users it doesn't have. It fits pest companies with several technicians plus office staff, especially those doing termite inspections, commercial and multi-unit accounts, or state chemical reporting: the core platform includes termite inspection, and the chemical tracking pages list EPA registration numbers per product and built-in reports for California and Arizona.</p>",
   "compare_html": "<h3>What the five-user minimum means for your bill</h3><p>PestPac doesn't publish a per-user rate, but its pricing rules let you work out how many users you'll be billed for before you talk to a consultant:</p><div class='tw' tabindex='0' role='region' aria-label='PestPac billed users'><table><tr><th>Your team (techs + office users)</th><th>Users billed</th><th>What to watch</th></tr><tr><td>2</td><td>5</td><td>You pay for 3 empty seats</td></tr><tr><td>4</td><td>5</td><td>1 empty seat; a 5th hire costs nothing extra</td></tr><tr><td>8</td><td>8</td><td>Adding a user mid-year is charged only through your contract anniversary</td></tr></table></div><p>Two more rules from the <a href='https://www.pestpac.com/pricing' rel='nofollow'>pricing page FAQ</a> (checked Dec 2, 2026): if you'd add two or more add-ons to a package, PestPac says the next package up \"usually costs less and includes more\"; and text credits and API calls are sold as prepaid yearly usage tiers whose allowance resets each contract year. Reductions and cancellations go through a contract changes team, so ask about contract length up front.</p><h3>PestPac vs tools that publish prices</h3><div class='tw' tabindex='0' role='region' aria-label='PestPac comparison'><table><tr><th></th><th>PestPac</th><th><a href='/tools/fieldroutes/'>FieldRoutes</a></th><th><a href='/tools/gorilladesk/'>GorillaDesk</a></th></tr><tr><td>Priced by</td><td>User, per year</td><td>Active customers</td><td>Route (unlimited users)</td></tr><tr><td>Published price</td><td>No</td><td>No</td><td>$49–$149/mo for 1 route</td></tr><tr><td>Minimum</td><td>5 users</td><td>Not published</td><td>1 route</td></tr><tr><td>Trial</td><td>Not listed</td><td>No (demo)</td><td>14 days</td></tr></table></div><p>If you're under five people, GorillaDesk's published plans let you price it today: one route on Pro is $99/mo ($1,188 a year billed monthly). See <a href='/best/pest-control-software/'>best pest control software</a> and <a href='/best/pest-control-software-cost/'>pest control software cost</a> for more.</p>",
   "faq": [
