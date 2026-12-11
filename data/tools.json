@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-11",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -151,7 +151,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-10"
+  "last_verified": "2026-12-11"
  },
  {
   "slug": "gorilladesk",
@@ -331,7 +331,7 @@
    "Setup fee amount not published",
    "Text follow-up, Zapier and CrewCal only on Pro ($229/mo)"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-11",
   "who_html": "<p>ResponsiBid is a quoting and sales tool, not a full field service platform. Its pricing page says it's designed to work alongside \"your CRM of choice\", which handles the scheduling, invoicing, payments and accounting. It works for in-person, phone and online quoting, so you don't need to sell online to use it.</p><p>It fits window cleaning, pressure washing and other exterior cleaning businesses that price by job details (building size, panes, add-ons) and want customers to get a price on the website without a call. If you only need to send a few quotes a week, the quote tools inside your CRM may be enough; see the <a href='/tools/jobber/'>Jobber</a> and <a href='/tools/housecall-pro/'>Housecall Pro</a> pages.</p><p>Seasonal businesses should note the pause option: on a monthly plan you can pay a reduced $50/mo for up to four months per calendar year while shut down. During the pause you can leave ResponsiBid on your website, but you can't edit bids; any automations you set up keep running.</p>",
   "compare_html": "<h3>Yearly cost, with and without the seasonal pause</h3><div class='tw' tabindex='0' role='region' aria-label='ResponsiBid yearly cost'><table><tr><th>Plan</th><th>12 months active</th><th>8 months active + 4 paused at $50</th><th>Saved by pausing</th></tr><tr><td>Startup</td><td>$0</td><td>$0</td><td>n/a</td></tr><tr><td>Scaling ($179/mo)</td><td>$2,148</td><td>$1,432 + $200 = $1,632</td><td>$516</td></tr><tr><td>Pro ($229/mo)</td><td>$2,748</td><td>$1,832 + $200 = $2,032</td><td>$716</td></tr></table></div><p class='note'>From <a href='https://www.responsibid.com/pricing' rel='nofollow'>responsibid.com/pricing</a>, checked Dec 2, 2026. Add the one-time setup fee (amount not published; ResponsiBid says it covers personalized setup of your account) and your CRM's own price.</p><h3>Total stack cost: ResponsiBid plus a CRM</h3><p>Because ResponsiBid needs a CRM for scheduling and invoicing, compare the pair, not ResponsiBid alone. Example for a solo operator, billed annually where the CRM offers it:</p><ul><li><strong>ResponsiBid Scaling + Jobber Core:</strong> $179 + $29 = $208/mo, or $2,496 a year. Note that Jobber Core doesn't include route optimization (that starts on Connect, $99/mo billed annually).</li><li><strong>ResponsiBid Scaling + Housecall Pro Basic:</strong> $179 + $59 = $238/mo, or $2,856 a year.</li><li><strong>ResponsiBid Startup (free) + either CRM:</strong> just the CRM price, but Startup doesn't connect to a CRM or put instant quoting on your site; those start on Scaling.</li></ul><p>Jobber and Housecall Pro prices checked on their pricing pages Dec 2, 2026. For tools that bundle quoting with scheduling, see <a href='/best/window-cleaning-software/'>window cleaning software</a> and <a href='/best/pressure-washing-software/'>pressure washing software</a>.</p>",
   "faq": [
@@ -870,7 +870,7 @@
   ],
   "who_html": "<p>BookingKoala's home page lists the industries it's set up for. Cleaning leads the list: home cleaning, office cleaning, post-construction, carpet cleaning, window cleaning, pool cleaning and gutter cleaning, plus lawn care, car wash, moving, pet grooming, dog walking, salons and other appointment businesses. Its pricing page defines a provider as \"someone that performs the service, which can be a maid, a dog walker, a barber, tutors.\"</p><p>It's built around customers booking online. Every plan includes a website builder with themes, your own domain, customizable booking forms with real-time availability, and customer, provider and admin dashboards. Features we confirmed on its <a href=\"https://bookingkoala.com/features/\" rel=\"nofollow\">features page</a>: pricing by quantity, hours or packages; multi-location pricing and sales tax by zip code; recurring appointments; an accept/decline option so providers confirm jobs; expedited same-day fees; invoicing; email and text campaigns with A/B testing; and a hiring module with applicant forms, auto-graded quizzes and signed contracts. Growing ($57/mo) adds advanced reports, referrals and ratings, gift cards, GPS clock in/out and SMS notifications. Premium ($197/mo) adds Campaigns (5,000 contacts), multi-step forms, daily discounts, multilingual and funnels.</p>",
   "compare_html": "<p>BookingKoala centers on online booking and your website. The other tools we track center on quoting, dispatch and field work. Here's how the published facts compare (all checked 2026-10-26):</p>{{table:bookingkoala,jobber,housecall-pro,kickserv}}<ul><li><strong><a href=\"/tools/jobber/\">Jobber</a></strong> starts at $29/mo billed annually ($49/mo monthly) for 1 user and lists QuickBooks Online and Xero sync from Connect. BookingKoala Starter is $27/mo and counts up to 5 providers, but it doesn't list QuickBooks.</li><li><strong><a href=\"/tools/housecall-pro/\">Housecall Pro</a></strong> includes online booking from Basic ($59/mo annually, 1 user) and route optimization on MAX. See <a href=\"/tools/housecall-pro-pricing/\">Housecall Pro pricing</a>.</li><li><strong><a href=\"/tools/kickserv/\">Kickserv</a></strong> includes 5 users on Start ($60/mo annually, $75/mo monthly) and QuickBooks Online on every plan.</li><li><strong><a href=\"/tools/responsibid/\">ResponsiBid</a></strong> is a quoting tool, not a CRM, and it's popular with window and exterior cleaners who want instant online quotes.</li></ul><p>Window cleaner? See <a href=\"/best/window-cleaning-software/\">best window cleaning software</a>, <a href=\"/best/window-cleaning-crm/\">best window cleaning CRM</a>, <a href=\"/best/window-cleaning-scheduling-software/\">window cleaning scheduling software</a> and <a href=\"/alternatives/jobber/\">Jobber alternatives</a>.</p>",
-  "last_verified": "2026-11-23"
+  "last_verified": "2026-12-11"
  },
  {
   "slug": "lawnpro",
@@ -1336,7 +1336,7 @@
    "Map/visual planner only on Ultimate (£33/mo per user + VAT)",
    "Core, Advanced and Ultimate capped at 10 users"
   ],
-  "last_verified": "2026-11-26"
+  "last_verified": "2026-12-11"
  },
  {
   "slug": "fieldroutes",
