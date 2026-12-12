@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-12",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -125,7 +125,7 @@
    }
   ],
   "extra_user": "$35/mo per additional user (MAX)",
-  "card_fee": "From 2.59%; bank payments 1%",
+  "card_fee": "Card reader or Tap to Pay 2.59%; online invoice card 2.99%; keyed-in, scanned or card on file 3.49%; Amex and business cards 3.49% any method; ACH 1%; PayPal/Venmo 2.99%; Klarna and PayPal Pay Later 4.99%; check deposit free; Instapay +1%; Tap to Pay +$5/active device/mo",
   "routing": "Routes on Essentials; route optimization on MAX",
   "quickbooks": "QuickBooks Online sync listed from Essentials up (pricing page); Housecall Pro's QuickBooks page says it also integrates with QuickBooks Desktop (plan not stated) and pushes invoices, customers, line items and payments",
   "chemical_tracking": "No dedicated chemical-application tracking: its pest control page says its checklists \"do not replace dedicated chemical-application tracking\"",
@@ -138,7 +138,8 @@
    "https://www.housecallpro.com/industries/snow-removal-software/",
    "https://www.housecallpro.com/features/quickbooks/",
    "https://www.housecallpro.com/industries/pressure-washing-software/",
-   "https://www.housecallpro.com/industries/pest-control-software/"
+   "https://www.housecallpro.com/industries/pest-control-software/",
+   "https://help.housecallpro.com/en/articles/2046930-housecall-pro-payment-processing-options"
   ],
   "best_for": "Small teams wanting users included in the plan",
   "starting_price": "$59/mo billed annually (Basic, 1 user); $79/mo monthly",
@@ -151,7 +152,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-11"
+  "last_verified": "2026-12-12"
  },
  {
   "slug": "gorilladesk",
@@ -213,7 +214,7 @@
    "Basic routing capped at 25 stops",
    "SMS is an extra $5/mo plus credit packs"
   ],
-  "last_verified": "2026-12-10"
+  "last_verified": "2026-12-12"
  },
  {
   "slug": "skimmer",
@@ -730,7 +731,7 @@
    "Dispatch mapping and GPS check-ins only on Run ($119/mo annual) and up",
    "Route optimization not listed on the pricing page"
   ],
-  "last_verified": "2026-11-22"
+  "last_verified": "2026-12-12"
  },
  {
   "slug": "servicem8",
