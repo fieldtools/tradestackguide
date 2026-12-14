@@ -240,5 +240,10 @@
     "url": "https://www.serviceautopilot.com/",
     "program": "No affiliate program checked or joined; plain link (added 2026-12-07)",
     "status": "plain"
+  },
+  "singleops": {
+    "url": "https://www.singleops.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-14; site now redirects to granum.com/singleops/)",
+    "status": "plain"
   }
 }
