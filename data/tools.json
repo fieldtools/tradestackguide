@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-14",
+  "last_verified": "2026-12-16",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -152,7 +152,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-14"
+  "last_verified": "2026-12-16"
  },
  {
   "slug": "gorilladesk",
@@ -332,7 +332,7 @@
    "Setup fee amount not published",
    "Text follow-up, Zapier and CrewCal only on Pro ($229/mo)"
   ],
-  "last_verified": "2026-12-14",
+  "last_verified": "2026-12-16",
   "who_html": "<p>ResponsiBid is a quoting and sales tool, not a full field service platform. Its pricing page says it's designed to work alongside \"your CRM of choice\", which handles the scheduling, invoicing, payments and accounting. It works for in-person, phone and online quoting, so you don't need to sell online to use it.</p><p>It fits window cleaning, pressure washing and other exterior cleaning businesses that price by job details (building size, panes, add-ons) and want customers to get a price on the website without a call. If you only need to send a few quotes a week, the quote tools inside your CRM may be enough; see the <a href='/tools/jobber/'>Jobber</a> and <a href='/tools/housecall-pro/'>Housecall Pro</a> pages.</p><p>Seasonal businesses should note the pause option: on a monthly plan you can pay a reduced $50/mo for up to four months per calendar year while shut down. During the pause you can leave ResponsiBid on your website, but you can't edit bids; any automations you set up keep running.</p>",
   "compare_html": "<h3>Yearly cost, with and without the seasonal pause</h3><div class='tw' tabindex='0' role='region' aria-label='ResponsiBid yearly cost'><table><tr><th>Plan</th><th>12 months active</th><th>8 months active + 4 paused at $50</th><th>Saved by pausing</th></tr><tr><td>Startup</td><td>$0</td><td>$0</td><td>n/a</td></tr><tr><td>Scaling ($179/mo)</td><td>$2,148</td><td>$1,432 + $200 = $1,632</td><td>$516</td></tr><tr><td>Pro ($229/mo)</td><td>$2,748</td><td>$1,832 + $200 = $2,032</td><td>$716</td></tr></table></div><p class='note'>From <a href='https://www.responsibid.com/pricing' rel='nofollow'>responsibid.com/pricing</a>, checked Dec 2, 2026. Add the one-time setup fee (amount not published; ResponsiBid says it covers personalized setup of your account) and your CRM's own price.</p><h3>Total stack cost: ResponsiBid plus a CRM</h3><p>Because ResponsiBid needs a CRM for scheduling and invoicing, compare the pair, not ResponsiBid alone. Example for a solo operator, billed annually where the CRM offers it:</p><ul><li><strong>ResponsiBid Scaling + Jobber Core:</strong> $179 + $29 = $208/mo, or $2,496 a year. Note that Jobber Core doesn't include route optimization (that starts on Connect, $99/mo billed annually).</li><li><strong>ResponsiBid Scaling + Housecall Pro Basic:</strong> $179 + $59 = $238/mo, or $2,856 a year.</li><li><strong>ResponsiBid Startup (free) + either CRM:</strong> just the CRM price, but Startup doesn't connect to a CRM or put instant quoting on your site; those start on Scaling.</li></ul><p>Jobber and Housecall Pro prices checked on their pricing pages Dec 2, 2026. For tools that bundle quoting with scheduling, see <a href='/best/window-cleaning-software/'>window cleaning software</a> and <a href='/best/pressure-washing-software/'>pressure washing software</a>.</p>",
   "faq": [
@@ -407,7 +407,7 @@
    "Good/Better/Best sales proposals and service plans only on Ultimate",
    "Zapier and open API only on Ultimate"
   ],
-  "last_verified": "2026-12-14"
+  "last_verified": "2026-12-16"
  },
  {
   "slug": "quoteiq",
