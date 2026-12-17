@@ -82,7 +82,7 @@
    "Core covers 1 user (plus one extra seat); bigger teams need Connect or higher",
    "Chemical tracking needs Connect or higher and is entered on the web, not in the mobile app"
   ],
-  "last_verified": "2026-12-16",
+  "last_verified": "2026-12-17",
   "add_ons": "Marketing Tools $99/mo, Receptionist (AI) $99/mo, Pipeline $49/mo (add-ons on Core, Connect and Grow; listed as Plus features). Reviews add-on price not published (unknown)"
  },
  {
@@ -152,7 +152,7 @@
    "Monthly billing costs $20-$40/mo more than annual",
    "Route optimization only on MAX"
   ],
-  "last_verified": "2026-12-16"
+  "last_verified": "2026-12-17"
  },
  {
   "slug": "gorilladesk",
@@ -214,7 +214,7 @@
    "Basic routing capped at 25 stops",
    "SMS is an extra $5/mo plus credit packs"
   ],
-  "last_verified": "2026-12-12"
+  "last_verified": "2026-12-17"
  },
  {
   "slug": "skimmer",
@@ -276,7 +276,7 @@
    "Pool-only",
    "Card processing rate and annual pricing not published"
   ],
-  "last_verified": "2026-12-14",
+  "last_verified": "2026-12-17",
   "add_ons": "Service Texts $0.029/message (Getting Started; included on Scaling Up and Enterprise), AI Phone $99/mo, Marketing Suite $150/mo, Bookkeeping from $198/mo (all three on every plan), CRM Integrations $49/mo and Google Calendar $25/mo (Getting Started and Scaling Up; included on Enterprise)"
  },
  {
@@ -972,7 +972,7 @@
    "$65/mo per active field tech adds up as you hire",
    "Trial length, contract terms and card fees not published"
   ],
-  "last_verified": "2026-12-09"
+  "last_verified": "2026-12-17"
  },
  {
   "slug": "pool-office-manager",
@@ -997,12 +997,12 @@
     "annual": "unknown"
    }
   ],
-  "extra_user": "$25/mo per additional active user, no user limit; deactivate users in the off-season",
+  "extra_user": "$25/mo per additional active user, no user limit; 12+ users can contact POM for a fleet rate (not published; back on the pricing page 2026-12-17); deactivate users in the off-season",
   "card_fee": "Stripe standard rates (card and ACH); QuickBooks Online Payments or Biller Genie with Fortis as alternatives",
   "routing": "Route optimization; Timeline, Map, Combined and Calendar schedule views; drag-and-drop; recurring appointments; Unassigned queue",
   "quickbooks": "QuickBooks Online 2-way sync (+$25/mo add-on); page also says it works with QuickBooks Desktop",
   "chemical_tracking": "Per-visit readings (pH, chlorine, alkalinity, calcium, CYA, salt, phosphorus, copper, iron and more) shown beside the last visit, LSI and dosing from each body of water's gallons, chemicals-used logging; readings appear on the customer's service report",
-  "online_booking": "unknown",
+  "online_booking": "Not listed on the pricing or features pages (checked 2026-12-17)",
   "rating": "unknown",
   "sms": "Customer texting from $10/mo plus usage (optional)",
   "sources": [
@@ -1022,7 +1022,7 @@
    "Highest one-user price of the pool tools we track ($125/mo)",
    "QuickBooks sync (+$25/mo) and texting (from $10/mo) are paid add-ons"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-17",
   "add_ons": "QuickBooks Online sync +$25/mo; customer texting from $10/mo plus usage; video storage +$25/mo (roughly 1,000-2,000 short videos)"
  },
  {
@@ -1229,7 +1229,7 @@
    "$3 per location is more per pool than Skimmer's $2 Scaling Up rate",
    "Route optimization not on the free plan"
   ],
-  "last_verified": "2026-12-09"
+  "last_verified": "2026-12-17"
  },
  {
   "slug": "paythepoolman",
@@ -1272,7 +1272,7 @@
    "ACH and Apple/Google Pay need the $25/mo customer app add-on",
    "Payroll sign-up fee and text credit prices not published"
   ],
-  "last_verified": "2026-12-09"
+  "last_verified": "2026-12-17"
  },
  {
   "slug": "squeegee",
