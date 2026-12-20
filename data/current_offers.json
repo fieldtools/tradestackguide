@@ -56,6 +56,20 @@
       "ends_on_printed": true,
       "remove_on": "2026-12-25",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "lmn-2026-12",
+      "tool_slugs": [
+        "lmn"
+      ],
+      "headline": "Current offer, sign by Dec 31, 2026",
+      "body_html": "<p><strong>Current offer, sign by Dec 31, 2026.</strong> LMN&rsquo;s pricing page (checked Dec 20, 2026) shows a banner: &ldquo;January to March, on us &mdash; 3 months of LMN and Greenius free, plus 3 event tickets. Sign by Dec 31.&rdquo; Plan eligibility and contract terms are not printed on the banner, so confirm details with Granum before signing up. We&rsquo;ll remove this note on Jan 1, 2027.</p>",
+      "source_url": "https://granum.com/lmn/pricing/",
+      "source_label": "LMN pricing page",
+      "ends_on": "2026-12-31",
+      "ends_on_printed": true,
+      "remove_on": "2027-01-01",
+      "last_verified": "2026-12-20"
     }
   ]
 }
