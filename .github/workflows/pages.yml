@@ -19,7 +19,7 @@ jobs:
         run: python3 scripts/indexnow_ping.py fetch
         continue-on-error: true
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with: {path: dist, include-hidden-files: true}
       # Pass sitemaps to the deploy job so IndexNow can still ping after the site is live.
       - name: Persist IndexNow state
