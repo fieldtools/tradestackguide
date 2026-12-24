@@ -1192,28 +1192,28 @@
     "trades": [
       "pool"
     ],
-    "free_trial": "Free Essential plan (up to 3 locations); 30-day money-back guarantee on paid plans; homepage says no credit card required to start",
-    "contract": "No long-term contracts; month-to-month or annual, cancel anytime without fees; plan changes take effect next billing cycle",
+    "free_trial": "Free Essential plan (up to 3 serviced locations, no credit card required to start per homepage); 30-day money-back guarantee on paid plans (full refund within 30 days if unsatisfied)",
+    "contract": "No long-term contracts; month-to-month or annual, cancel anytime without fees; upgrades or downgrades take effect on the next billing cycle. Credit cards accepted; annual plans can pay by ACH bank transfer (via support)",
     "plans": [
       {
         "name": "Essential",
-        "users": "unknown (mobile app for technicians included)",
-        "monthly_no_commit": "Free (up to 3 locations)",
+        "users": "Per-user limit not published (mobile app for technicians included)",
+        "monthly_no_commit": "Free (up to 3 serviced locations)",
         "annual": "Free"
       },
       {
         "name": "Professional",
-        "users": "unknown (priced per serviced location)",
-        "monthly_no_commit": "$3/serviced location/mo, minimum $99/mo",
-        "annual": "unknown (annual plans offered; price not published)"
+        "users": "Per-user limit not published (priced per serviced location)",
+        "monthly_no_commit": "$3.00/serviced location/mo ($99/mo minimum; covers up to 33 locations)",
+        "annual": "unknown (annual billing offered with ACH option; annual rate not published)"
       }
     ],
-    "extra_user": "Priced per serviced location (a unique address worked that month; multiple visits count once); per-user fees not published",
-    "card_fee": "unknown (payment portal with card, ACH and AutoPay; processing rates not published)",
-    "routing": "Basic scheduling & routing on Essential (free); route optimization and visual schedule calendar on Professional",
-    "quickbooks": "Two-way QuickBooks Online sync (homepage and features page); plan not stated",
-    "chemical_tracking": "LSI calculator powered by Orenda with smart dosing; guided checklists and equipment tracking listed on features page (plan split not stated)",
-    "online_booking": "unknown (customer portal lets customers request services, per homepage)",
+    "extra_user": "Priced per serviced location (any unique customer address where you complete work during the month; multiple visits to the same address count once). Per-technician or per-admin fees are not published",
+    "card_fee": "unknown (customer portal supports credit cards, ACH, card-on-file and AutoPay; payment processing rates and processor are not published)",
+    "routing": "Basic scheduling and routing on Essential (free); one-click route optimization, drag-and-drop visual schedule calendar and recurring assignments on Professional",
+    "quickbooks": "Two-way QuickBooks Online sync listed on the features page; plan requirement not specified on the pricing table",
+    "chemical_tracking": "Orenda-powered LSI calculator with real-time water balance and smart dosing recommendations, guided checklists, photo capture and automated post-service email summaries (features page)",
+    "online_booking": "unknown (Professional includes a self-service customer portal for service history and payments; public instant online booking is not listed)",
     "rating": "unknown",
     "sources": [
       "https://www.upbuoy.com/pricing",
@@ -1221,18 +1221,45 @@
       "https://www.upbuoy.com/features",
       "https://www.upbuoy.com/solutions/spa-cleaning-software"
     ],
-    "best_for": "Pool route businesses that want per-pool pricing with a free plan to test on up to 3 locations",
-    "starting_price": "Free (Essential, up to 3 locations); Professional $3/location/mo, $99/mo minimum",
+    "best_for": "Small or brand-new pool and spa routes (under ~35–40 pools) that want a free 3-location starter tier, Orenda-powered LSI dosing, and per-location billing without a contract",
+    "starting_price": "Free (Essential, up to 3 locations); Professional $3/location/mo ($99/mo min)",
     "pros": [
-      "Free Essential plan for up to 3 locations",
-      "Route optimization on Professional",
-      "30-day money-back guarantee; no long-term contracts"
+      "Free Essential plan for up to 3 serviced locations with no credit card required to start",
+      "LSI calculator powered by Orenda with smart dosing, photo proof, checklists and automated service emails",
+      "Multiple visits to the same address in a month count as one location; no long-term contracts and 30-day money-back guarantee",
+      "Dedicated spa/hot tub equipment tracking (year, make, model, drain/refill schedules) and two-way QuickBooks Online sync"
     ],
     "cons": [
-      "$3 per location is more per pool than Skimmer's $2 Scaling Up rate",
-      "Route optimization not on the free plan"
+      "At $3/location/mo ($99 min), Professional costs $1/pool more than Skimmer Scaling Up ($2/pool) and $2/pool more than Skimmer Getting Started ($1/pool)",
+      "Route optimization, visual schedule calendar, work orders, customer portal, profit reports and API access are all locked behind Professional ($99/mo min)",
+      "Annual plan price, payment processing fees, user limits and offline mobile behavior are not published on the pricing page"
     ],
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-24",
+    "seo_description": "UpBuoy pricing and features verified 2026-12-24: free Essential (up to 3 pools), Professional at $3/location ($99 min), Orenda LSI, and cost math vs Skimmer & Pool Brain.",
+    "who_html": "<p>UpBuoy is built for residential pool and spa service routes that want to test software on a live handful of accounts before paying. The free <strong>Essential</strong> plan covers up to 3 serviced locations with no credit card required, and paid billing stays month-to-month with a 30-day money-back guarantee.</p>\n<h3>Essential (Free) vs Professional ($3/location, $99/mo min)</h3>\n<p>UpBuoy's pricing page splits features sharply between its two tiers. Any route beyond 3 pools—or any operator who wants route optimization, work orders, or a customer portal—moves to Professional:</p>\n<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"UpBuoy Essential vs Professional feature split\"><table>\n<tr><th>Feature</th><th>Essential (Free, up to 3 locations)</th><th>Professional ($3/location/mo, $99 min)</th></tr>\n<tr><td>Technician mobile app</td><td>Included</td><td>Included</td></tr>\n<tr><td>Basic scheduling &amp; routing</td><td>Included</td><td>Included</td></tr>\n<tr><td>Customer management &amp; basic reporting</td><td>Included</td><td>Included</td></tr>\n<tr><td>One-click route optimization</td><td>Not included</td><td>Included</td></tr>\n<tr><td>Visual schedule calendar (drag-and-drop)</td><td>Not included</td><td>Included</td></tr>\n<tr><td>Work order management</td><td>Not included</td><td>Included</td></tr>\n<tr><td>Customer portal (history &amp; payments)</td><td>Not included</td><td>Included</td></tr>\n<tr><td>Advanced billing &amp; profit reports</td><td>Not included</td><td>Included</td></tr>\n<tr><td>Priority support &amp; API access</td><td>Not included</td><td>Included</td></tr>\n</table></div>\n<h3>Field tools, Orenda LSI, and spa tracking</h3>\n<ul>\n<li><strong>Water chemistry:</strong> UpBuoy's features page lists an <strong>LSI calculator powered by Orenda</strong> with real-time water balance calculations and smart dosing recommendations, alongside guided checklists, photo capture, and automated post-visit email summaries with photo proof.</li>\n<li><strong>Spa and hot tub routes:</strong> UpBuoy's spa cleaning page lists equipment tracking by year, make, and model, drain/refill and repair scheduling, card-on-file billing, and supply/parts inventory with reorder alerts.</li>\n<li><strong>Billing &amp; QuickBooks:</strong> Features include automatic invoice generation from service data, online credit card and ACH payments with AutoPay, and two-way QuickBooks Online sync (the pricing table does not state whether QuickBooks sync requires Professional).</li>\n</ul>\n<h3>Plan limits and gotchas to check before signing up</h3>\n<ul>\n<li><strong>The $99/mo floor covers up to 33 pools:</strong> Because Professional is $3/serviced location with a $99 minimum ($99 &divide; $3 = 33), a 10-pool route pays $99/mo ($9.90/pool) and a 33-pool route pays the same $99/mo. Per-pool scaling starts at location #34.</li>\n<li><strong>How a \"serviced location\" is counted:</strong> UpBuoy's pricing FAQ defines a location as any unique customer address where you complete work during the month—multiple weekly visits to the same address count once. (Addresses not serviced in a given month are not counted as completed work, though the $99 monthly minimum still applies on Professional.)</li>\n<li><strong>Unpublished details:</strong> UpBuoy does not publish its annual plan discount/rate (only that annual plans can pay by ACH via support), its credit-card/ACH processing fees, whether technician or admin user counts are capped, or whether the mobile app works offline without cell signal. Confirm those during the 30-day guarantee window.</li>\n</ul>",
+    "compare_html": "<p>UpBuoy's $3/location/mo rate is easy to understand, but it climbs faster than rival pool tools once your route passes ~40 pools. The table below shows monthly and yearly totals with the exact math at five route sizes (all competitor rates verified Dec 2026):</p>\n<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"UpBuoy cost by pool count vs competitors\"><table>\n<tr><th>Tool &amp; pricing model</th><th>3 pools (1 tech)</th><th>40 pools (1 tech)</th><th>80 pools (1 tech)</th><th>150 pools (3 techs)</th><th>300 pools (5 techs)</th></tr>\n<tr><td><strong>UpBuoy</strong> (Essential free &le;3; Pro $3/pool, $99 min)</td><td><strong>$0/mo</strong> ($0/yr)</td><td><strong>$120/mo</strong> ($1,440/yr; 40&times;$3)</td><td><strong>$240/mo</strong> ($2,880/yr; 80&times;$3)</td><td><strong>$450/mo</strong> ($5,400/yr; 150&times;$3)</td><td><strong>$900/mo</strong> ($10,800/yr; 300&times;$3)</td></tr>\n<tr><td><a href=\"/tools/skimmer/\">Skimmer</a> Getting Started ($1/pool, $49 min)</td><td>$49/mo ($588/yr)</td><td>$49/mo ($588/yr)</td><td>$80/mo ($960/yr)</td><td>$150/mo ($1,800/yr)</td><td>$300/mo ($3,600/yr)</td></tr>\n<tr><td><a href=\"/tools/skimmer/\">Skimmer</a> Scaling Up ($2/pool, $98 min)</td><td>$98/mo ($1,176/yr)</td><td>$98/mo ($1,176/yr)</td><td>$160/mo ($1,920/yr)</td><td>$300/mo ($3,600/yr)</td><td>$600/mo ($7,200/yr)</td></tr>\n<tr><td><a href=\"/tools/pool-brain/\">Pool Brain</a> ($50 base + $65/field tech)</td><td>$115/mo ($1,380/yr)</td><td>$115/mo ($1,380/yr)</td><td>$115/mo ($1,380/yr)</td><td>$245/mo ($2,940/yr; $50+3&times;$65)</td><td>$375/mo ($4,500/yr; $50+5&times;$65)</td></tr>\n<tr><td><a href=\"/tools/paythepoolman/\">Paythepoolman</a> ($50 base + $15/tech)</td><td>$65/mo ($780/yr)</td><td>$65/mo ($780/yr)</td><td>$65/mo ($780/yr)</td><td>$95/mo ($1,140/yr; $50+3&times;$15)</td><td>$125/mo ($1,500/yr; $50+5&times;$15)</td></tr>\n<tr><td><a href=\"/tools/pool-office-manager/\">Pool Office Manager</a> ($125 first + $25/extra user)</td><td>$125/mo ($1,500/yr)</td><td>$125/mo ($1,500/yr)</td><td>$125/mo ($1,500/yr)</td><td>$175/mo ($2,100/yr; $125+2&times;$25)</td><td>$225/mo ($2,700/yr; $125+4&times;$25)</td></tr>\n</table></div>\n<h3>What the break-even math shows</h3>\n<ul>\n<li><strong>Vs <a href=\"/tools/skimmer/\">Skimmer</a>:</strong> UpBuoy wins on price only at <strong>1–3 pools</strong> (Essential is free vs Skimmer's $49/mo floor). From 4 pools up, Skimmer Getting Started ($1/pool, $49 min) is less than half the price, and Skimmer Scaling Up ($2/pool, $98 min) saves <strong>$960/yr at 80 pools</strong> ($1,920 vs $2,880) and <strong>$1,800/yr at 150 pools</strong> ($3,600 vs $5,400).</li>\n<li><strong>Vs per-tech tools (<a href=\"/tools/pool-brain/\">Pool Brain</a>, <a href=\"/tools/pool-office-manager/\">Pool Office Manager</a>, <a href=\"/tools/paythepoolman/\">Paythepoolman</a>):</strong> A solo tech crosses Pool Brain ($115/mo) at <strong>39 pools</strong> (39 &times; $3 = $117) and Pool Office Manager ($125/mo) at <strong>42 pools</strong> (42 &times; $3 = $126). A 3-tech company crosses Pool Brain ($245/mo) at <strong>82 pools</strong> (82 &times; $3 = $246) and saves $2,460/yr with Pool Brain at 150 pools. Paythepoolman ($65/mo solo, $95/mo for 3 techs) is cheaper than UpBuoy Professional at every pool count above 3.</li>\n<li><strong>Who should still pick UpBuoy:</strong> Brand-new operators testing on 1–3 accounts for free, or small routes (under ~35 pools) that specifically want Orenda-powered LSI dosing, API access, and a visual drag-and-drop schedule without a long-term contract. Larger routes should compare our <a href=\"/best/pool-service-software/\">pool service software guide</a>, <a href=\"/best/pool-service-software-cost/\">pool software cost breakdown</a>, and <a href=\"/best/free-pool-service-software/\">free pool service software</a> page.</li>\n</ul>",
+    "faq": [
+      [
+        "Is UpBuoy really free?",
+        "UpBuoy's Essential plan is free for up to 3 serviced locations per month, with no credit card required to start (per UpBuoy's homepage and pricing page). It includes the technician mobile app, basic scheduling and routing, customer management, and basic reporting, but excludes route optimization, visual schedule calendar, work orders, customer portal, profit reports, and API access."
+      ],
+      [
+        "How does UpBuoy count serviced locations?",
+        "According to UpBuoy's pricing FAQ, a serviced location is any unique customer address where you complete work during the month. Multiple weekly visits to the same address count as one location for that month."
+      ],
+      [
+        "How much does UpBuoy cost for 50 or 100 pools?",
+        "On UpBuoy Professional ($3.00/serviced location/mo with a $99/mo minimum), 50 serviced pools cost $150/mo ($1,800/yr) and 100 serviced pools cost $300/mo ($3,600/yr). Any route from 4 to 33 pools pays the $99/mo minimum ($1,188/yr)."
+      ],
+      [
+        "Does UpBuoy integrate with QuickBooks?",
+        "Yes. UpBuoy's features page lists two-way QuickBooks Online sync, along with automatic invoice generation, credit card and ACH payments, and AutoPay. The pricing table does not specify whether QuickBooks sync is included on the free Essential plan or requires Professional."
+      ],
+      [
+        "How does UpBuoy compare to Skimmer on price?",
+        "UpBuoy is cheaper only at 1–3 pools where Essential is free (Skimmer starts at $49/mo). Above 3 pools, UpBuoy Professional ($3/pool, $99 min) costs $1/pool/mo more than Skimmer Scaling Up ($2/pool, $98 min) and $2/pool/mo more than Skimmer Getting Started ($1/pool, $49 min)—a difference of $960/yr vs Scaling Up at 80 pools and $1,800/yr at 150 pools."
+      ]
+    ]
   },
   {
     "slug": "paythepoolman",
